@@ -1,0 +1,852 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Intentionally kept consistent across locales -->
+    <string name="app_name" translatable="false">পড়তে ব!</string>
+    <string name="app_sub_tag" translatable="false">Porte Bo!</string>
+    <string name="footer_instagram_handle" translatable="false">@pangash.sakib</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_app_tiers">App list</string>
+    <string name="nav_routine">Routine</string>
+    <string name="nav_settings">Settings</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Customize language, appearance, and permissions</string>
+    <string name="settings_theme_desc">Switch between light and dark mode</string>
+    <string name="settings_language_desc">Choose your preferred language</string>
+
+    <string name="lockdown_active_banner">Turn on study lockdown</string>
+    <string name="btn_edit_tiers">Change app rules</string>
+    <string name="btn_see_more">See more</string>
+    <string name="preview_stop_screen">Preview stop screen</string>
+    <string name="greylist_trackers_title">Greylist timers</string>
+    <string name="greylist_trackers_desc">Only the currently open app timer runs. Other app timers remain paused.</string>
+
+    <string name="no_cancel_rule_title">NO CANCEL rule</string>
+    <string name="no_cancel_rule_desc">Once lockdown starts, it cannot be stopped until the timer finishes.</string>
+    <string name="daily_focus_title">Daily routine</string>
+    <string name="daily_focus_how_it_works">Choose a start and end time, then save the routine.</string>
+    <string name="btn_save_routine">Save routine</string>
+    <string name="btn_1_hour">1 hour</string>
+    <string name="btn_2_hour">2 hours</string>
+    <string name="btn_4_hour">4 hours</string>
+    <string name="quick_lockdown_title">Quick lockdown</string>
+    <string name="quick_lockdown_desc">Choose a duration and start lockdown when you begin studying.</string>
+    <string name="exam_routine_title">Scheduled Lockdown</string>
+    <string name="exam_routine_desc">Pick a start and end date &amp; time, or toggle Exam Mode for an exam countdown.</string>
+    <string name="btn_add_exam_date">Add scheduled lockdown</string>
+
+    <string name="stop_screen_title">Stop — this app is now closed</string>
+    <string name="stop_screen_box_title">Lockdown is running</string>
+    <string name="stop_screen_box_desc">This app cannot be used during lockdown.</string>
+    <string name="stop_screen_btn_close">Close</string>
+    <string name="stop_screen_countdown">Closing in %1$ss</string>
+
+    <string name="accessibility_desc">Accessibility Service detects app changes and runs lockdown.</string>
+    <string name="update_check_failed_rate_limit">Couldn\'t check for updates: GitHub is limiting requests, try again later.</string>
+    <string name="update_check_failed_connection">Couldn\'t check for updates: Couldn\'t reach GitHub, check your connection.</string>
+    <string name="update_download_in_progress">An update download is already in progress.</string>
+    <string name="btn_open_release_page">Open release page</string>
+    <string name="error_no_browser_release_page">No browser app found to open the release page.</string>
+    <string name="lockdown_reminder_channel_name">Lockdown reminders</string>
+    <string name="lockdown_reminder_channel_desc">Alerts 5 minutes before a daily or scheduled lockdown starts</string>
+    <string name="lockdown_reminder_daily_title">Daily lockdown starts in 5 minutes</string>
+    <string name="lockdown_reminder_scheduled_title">Scheduled lockdown starts in 5 minutes</string>
+    <string name="lockdown_reminder_body">Tap to open Porte Bo!</string>
+    <string name="routine_saved_starts_in">Saved. Starts in %1$s</string>
+    <string name="update_channel_name">Updates</string>
+    <string name="update_channel_desc">Alerts when a new version is available or installed</string>
+    <string name="update_available_notif_title">New version %1$s available</string>
+    <string name="update_available_notif_subtext">See what\'s new in Notifications</string>
+    <string name="update_available_notif_body">Tap to view release notes and update</string>
+    <string name="update_installed_notif_title">Updated to v%1$s</string>
+    <string name="update_installed_notif_body">Tap to open Porte Bo!</string>
+    <string name="setup_reminder_channel_name">Setup reminders</string>
+    <string name="setup_reminder_channel_desc">One-time reminder if Accessibility permission is not turned on</string>
+    <string name="setup_reminder_notif_title">Finish setting up Porte Bo!</string>
+    <string name="setup_reminder_notif_body">Turn on Accessibility Service so lockdown can block distracting apps.</string>
+    <string name="time_period_am">AM</string>
+    <string name="time_period_pm">PM</string>
+    <string name="crash_last_section_title">Last crash</string>
+    <string name="crash_log_empty">No crash recorded yet.</string>
+    <string name="crash_btn_copy">Copy</string>
+    <string name="crash_btn_share">Share</string>
+    <string name="crash_btn_clear">Clear</string>
+    <string name="crash_btn_simulate">Simulate crash</string>
+    <string name="crash_simulate_dialog_title">Simulate a crash?</string>
+    <string name="crash_simulate_dialog_message">This will throw a test RuntimeException and close the app so you can verify the crash logger after reopening.</string>
+    <string name="crash_simulate_dialog_confirm">Crash app</string>
+    <string name="crash_simulate_dialog_cancel">Cancel</string>
+    <string name="crash_toast_copied">Crash report copied.</string>
+    <string name="crash_toast_cleared">Crash logs cleared.</string>
+    <string name="crash_toast_no_share_app">No app found to share crash report.</string>
+    <string name="crash_share_chooser_title">Share crash report</string>
+    <string name="crash_share_subject">Porte Bo! Crash Report</string>
+    <string name="tiers_reminder_title">App Tiers</string>
+    <string name="tiers_reminder_message">No apps are limited yet. Choose which apps to limit?</string>
+    <string name="tiers_reminder_btn_choose">Choose apps</string>
+    <string name="tiers_reminder_btn_later">Later</string>
+    <string name="routine_deleted_snackbar">Deleted</string>
+    <string name="routine_undo">Undo</string>
+    <string name="debug_log_title">Debug log</string>
+    <string name="debug_log_verbose">Verbose</string>
+    <string name="debug_log_loading">Loading logs…</string>
+    <string name="debug_log_empty">No debug logs yet.</string>
+    <string name="debug_log_empty_filtered">No non-verbose logs in buffer (%1$d hidden).</string>
+    <string name="debug_log_meta_single">%1$s · %2$s</string>
+    <string name="debug_log_lines_count">%1$s lines</string>
+    <string name="debug_log_lines_filtered">%1$s / %2$s lines</string>
+    <string name="debug_log_btn_share">Share</string>
+    <string name="debug_log_btn_clear">Clear</string>
+    <string name="debug_log_btn_close">Close</string>
+    <string name="debug_log_toast_cleared">Logs cleared.</string>
+    <string name="debug_log_toast_no_share_app">No app found to share logs.</string>
+    <string name="debug_log_share_chooser_title">Share debug log</string>
+    <string name="debug_log_share_subject">Porte Bo! Debug Log</string>
+    <string name="setup_complete_title">You\'re all set!</string>
+    <string name="setup_complete_message">Choose which apps to limit in App Tiers</string>
+    <string name="setup_complete_btn_open_tiers">Open App Tiers</string>
+    <string name="setup_complete_btn_later">Later</string>
+    <string name="btn_copied">Copied</string>
+    <string name="btn_cleared">Cleared</string>
+    <string name="scheduled_lockdown_saved">Scheduled lockdown saved.</string>
+    <string name="tiers_picker_done_snackbar">Apps updated.</string>
+    <string name="a11y_success_tick_done">%1$s, done</string>
+
+    <!-- FIX25 -->
+    <string name="picker_title">Choose app (add to Greylist)</string>
+    <!-- FIX25 -->
+    <string name="picker_search_hint">Search installed apps…</string>
+    <!-- FIX25 -->
+    <string name="btn_done">Done</string>
+    <!-- FIX25 -->
+    <string name="color_picker_title">Choose app color</string>
+    <!-- FIX25 -->
+    <string name="color_picker_subtitle">Pick any custom single color or gradient style</string>
+    <!-- FIX25 -->
+    <string name="color_picker_preview_label">Color Preview</string>
+    <!-- FIX25 -->
+    <string name="color_picker_hex_placeholder">#E50914</string>
+    <!-- FIX25 -->
+    <string name="color_picker_tab_single">Single Color</string>
+    <!-- FIX25 -->
+    <string name="color_picker_tab_gradient">Gradient</string>
+    <!-- FIX25 -->
+    <string name="color_picker_build_gradient">Build custom gradient</string>
+    <!-- FIX25 -->
+    <string name="color_picker_swap_gradient">⇄ Swap</string>
+    <!-- FIX25 -->
+    <string name="color_picker_stop_start">Color 1 (Start)</string>
+    <!-- FIX25 -->
+    <string name="color_picker_stop_end">Color 2 (End)</string>
+    <!-- FIX25 -->
+    <string name="color_picker_dir_diagonal">↘ Diagonal</string>
+    <!-- FIX25 -->
+    <string name="color_picker_dir_horizontal">→ Horizontal</string>
+    <!-- FIX25 -->
+    <string name="color_picker_dir_vertical">↓ Vertical</string>
+    <!-- FIX25 -->
+    <string name="color_picker_quick_presets">Quick presets:</string>
+    <!-- FIX25 -->
+    <string name="color_picker_custom_mixer">Custom color mixer</string>
+    <!-- FIX25 -->
+    <string name="color_picker_hue">Hue</string>
+    <!-- FIX25 -->
+    <string name="color_picker_sat">Sat</string>
+    <!-- FIX25 -->
+    <string name="color_picker_bri">Bri</string>
+    <!-- FIX25 -->
+    <string name="btn_apply">Apply</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_subtitle">Set exact start and end date &amp; time.</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_title_hint">Title (e.g. Deep Work or Physics Exam)</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_starts">Starts</string>
+    <!-- FIX25 -->
+    <string name="date_format_placeholder">YYYY-MM-DD</string>
+    <!-- FIX25 -->
+    <string name="time_hint_6pm">6:00 PM</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_ends">Ends</string>
+    <!-- FIX25 -->
+    <string name="time_hint_10pm">10:00 PM</string>
+    <!-- FIX25 -->
+    <string name="exam_mode_label">Exam Mode</string>
+    <!-- FIX25 -->
+    <string name="exam_mode_desc">Auto-fills End Date to an exam countdown</string>
+    <!-- FIX25 -->
+    <string name="exam_preset_1d">1d</string>
+    <!-- FIX25 -->
+    <string name="exam_preset_3d">3d</string>
+    <!-- FIX25 -->
+    <string name="exam_preset_7d">7d</string>
+    <!-- FIX25 -->
+    <string name="btn_save_scheduled_lockdown">Save scheduled lockdown</string>
+    <!-- FIX25 -->
+    <string name="feedback_dialog_subtitle">Choose how you would like to reach the developer.</string>
+    <!-- FIX25 -->
+    <string name="feedback_method_messenger">Messenger</string>
+    <!-- FIX25 -->
+    <string name="feedback_method_instagram">Instagram</string>
+    <!-- FIX25 -->
+    <string name="feedback_method_email">Email</string>
+    <!-- FIX25 -->
+    <string name="guardian_change_pin">Change PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_lock_now">Lock now</string>
+    <!-- FIX25 -->
+    <string name="quota_editor_hint">Set app daily quota between 1 and 180 minutes.</string>
+    <!-- FIX25 -->
+    <string name="quota_editor_daily_quota_hint">Daily quota</string>
+
+    <!-- FIX25 -->
+    <string name="time_picker_title">Select time</string>
+    <!-- FIX25 -->
+    <string name="time_picker_type">Type</string>
+    <!-- FIX25 -->
+    <string name="time_picker_minute_hint">MM</string>
+    <!-- FIX25 -->
+    <string name="btn_ok">OK</string>
+    <!-- FIX25 -->
+    <string name="update_dialog_title">New version available</string>
+    <!-- FIX25 -->
+    <string name="update_version_placeholder">v1.8.0</string>
+    <!-- FIX25 -->
+    <string name="update_current_version_placeholder">Current version: 1.7.1</string>
+    <!-- FIX25 -->
+    <string name="update_release_notes_label">Release notes</string>
+    <!-- FIX25 -->
+    <string name="update_btn_download_install">Download &amp; install</string>
+    <!-- FIX25 -->
+    <string name="app_tiers_title">Manage app rules</string>
+    <!-- FIX25 -->
+    <string name="tier_filter_all">All</string>
+    <!-- FIX25 -->
+    <string name="tier_filter_open">Open</string>
+    <!-- FIX25 -->
+    <string name="tier_filter_timer">Timer</string>
+    <!-- FIX25 -->
+    <string name="tier_filter_block">Block</string>
+    <!-- FIX25 -->
+    <string name="app_tiers_search_hint">Search apps</string>
+    <!-- FIX25 -->
+    <string name="app_tiers_add_app">Add app</string>
+
+    <!-- FIX25 -->
+    <string name="no_cancel_badge">NO CANCEL</string>
+    <!-- FIX25 -->
+    <string name="home_installed_apps">Installed apps</string>
+    <!-- FIX25 -->
+    <string name="home_stop_screen_test_title">Stop screen test</string>
+    <!-- FIX25 -->
+    <string name="home_stop_screen_test_subtitle">Preview the app block screen</string>
+    <!-- FIX25 -->
+    <string name="settings_theme_title">Theme</string>
+    <!-- FIX25 -->
+    <string name="settings_eye_comfort_desc">Eye Comfort filter</string>
+    <!-- FIX25 -->
+    <string name="settings_language_title">Language</string>
+    <!-- FIX25 -->
+    <string name="lang_english">English</string>
+    <!-- FIX25 -->
+    <string name="lang_bangla">Bangla</string>
+    <!-- FIX25 -->
+    <string name="settings_app_color_title">App color</string>
+    <!-- FIX25 -->
+    <string name="settings_app_color_desc">Pick any solid color or gradient</string>
+    <!-- FIX25 -->
+    <string name="settings_permissions_title">Permissions</string>
+    <!-- FIX25 -->
+    <string name="settings_locked_badge">Locked</string>
+    <!-- FIX25 -->
+    <string name="settings_permissions_desc">Enable Accessibility, Display over other apps, and Mute notifications access.</string>
+    <!-- FIX25 -->
+    <string name="perm_accessibility_service">Accessibility Service</string>
+    <!-- FIX25 -->
+    <string name="perm_status_off">Status: Off</string>
+    <!-- FIX25 -->
+    <string name="perm_btn_allow">Allow</string>
+    <!-- FIX25 -->
+    <string name="perm_display_over_apps">Display over other apps</string>
+    <!-- FIX25 -->
+    <string name="perm_mute_notifications">Mute notifications</string>
+    <!-- FIX25 -->
+    <string name="settings_messages_title">Block &amp; warning messages</string>
+    <!-- FIX25 -->
+    <string name="settings_messages_subtitle">Customize time-up, block, and check-in prompts</string>
+    <!-- FIX25 -->
+    <string name="a11y_expand">Expand</string>
+    <!-- FIX25 -->
+    <string name="settings_time_up_message_label">Time-up message</string>
+    <!-- FIX25 -->
+    <string name="settings_block_message_label">Block message</string>
+    <!-- FIX25 -->
+    <string name="settings_checkin_prompt_label">Check-in prompt</string>
+    <!-- FIX25 -->
+    <string name="settings_checkin_prompt_hint">Check-in prompt (e.g., Are you doomscrolling?)</string>
+    <!-- FIX25 -->
+    <string name="settings_btn_save_messages">Save messages</string>
+    <!-- FIX25 -->
+    <string name="settings_dev_tools_title">Developer tools</string>
+    <!-- FIX25 -->
+    <string name="settings_dev_logout">Logout dev mode</string>
+    <!-- FIX25 -->
+    <string name="settings_about_title">About Porte Bo!</string>
+    <!-- FIX25 -->
+    <string name="settings_about_subtitle">App guide, version info, and feedback</string>
+    <!-- FIX25 -->
+    <string name="settings_about_tagline">Porte Bo! · Stay focused</string>
+    <!-- FIX25 -->
+    <string name="settings_version_placeholder">Version 1.9.4</string>
+    <!-- FIX25 -->
+    <string name="guide_whitelist_title">1. Whitelist · Always open</string>
+    <!-- FIX25 -->
+    <string name="guide_whitelist_desc">Study apps like Calculator, PDF reader, and Docs always stay open.</string>
+    <!-- FIX25 -->
+    <string name="guide_greylist_title">2. Greylist · Timed daily quota</string>
+    <!-- FIX25 -->
+    <string name="guide_greylist_desc">Each app gets its own daily timer that pauses when you leave it.</string>
+    <!-- FIX25 -->
+    <string name="guide_blacklist_title">3. Blacklist · Blocked in lockdown</string>
+    <!-- FIX25 -->
+    <string name="guide_blacklist_desc">Opening these apps during lockdown triggers the block screen.</string>
+    <!-- FIX25 -->
+    <string name="settings_btn_send_feedback">Send feedback</string>
+    <!-- FIX25 -->
+    <string name="btn_collapse">Collapse</string>
+    <!-- FIX25 -->
+    <string name="settings_btn_check_updates">Check for updates</string>
+    <!-- FIX25 -->
+    <string name="settings_footer_created_with">"Created with ♥️ · "</string>
+
+    <!-- FIX25 -->
+    <string name="tier_protected_badge">Protected</string>
+    <!-- FIX25 -->
+    <string name="tier_mute_label">Mute</string>
+    <!-- FIX25 -->
+    <string name="tier_whitelist">Whitelist</string>
+    <!-- FIX25 -->
+    <string name="tier_greylist">Greylist</string>
+    <!-- FIX25 -->
+    <string name="tier_blacklist">Blacklist</string>
+    <!-- FIX25 -->
+    <string name="tier_daily_quota_label">Daily quota:</string>
+    <!-- FIX25 -->
+    <string name="btn_open_app">Open</string>
+
+    <!-- FIX25 -->
+    <string name="bubble_default_app_name">App</string>
+    <!-- FIX25 -->
+    <string name="stop_screen_icon_desc">Stop icon</string>
+
+    <!-- FIX25 -->
+    <string name="tier_muted_label">Muted</string>
+    <!-- FIX25 -->
+    <string name="tier_quota_minutes_format">%1$s min</string>
+    <!-- FIX25 -->
+    <string name="unit_min_short">min</string>
+    <!-- FIX25 -->
+    <string name="quota_editor_title">Timer quota</string>
+    <!-- FIX25 -->
+    <string name="btn_save">Save</string>
+    <!-- FIX25 -->
+    <string name="quota_editor_range_error">Enter between 1 and 180 minutes</string>
+
+    <!-- FIX25 -->
+    <string name="exam_countdown_format">Countdown: %1$sd %2$sh left</string>
+    <!-- FIX25 -->
+    <string name="exam_countdown_completed">Completed</string>
+
+    <!-- FIX25 -->
+    <string name="guardian_control_title">Guardian Control</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_setup_message">Set a PIN before handing the phone to a student. If you forget the PIN, clearing app data resets all settings.</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_digit_hint">6–12 digit PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_reenter_hint">Re-enter PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_set_pin_title">Set Guardian PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_btn_set_pin">Set PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_invalid_error">Enter a 6–12 digit PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_mismatch_error">PINs do not match</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_save_error">Could not save PIN. Try again.</string>
+    <!-- FIX25 -->
+    <string name="guardian_session_expired_retry">Session expired. Try again.</string>
+    <!-- FIX25 -->
+    <string name="guardian_enabled_toast">Guardian Control enabled.</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_label">Guardian PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_enter_pin_title">Enter Guardian PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_btn_unlock">Unlock</string>
+    <!-- FIX25 -->
+    <string name="guardian_lockout_wait_error">Wait %1$s seconds before trying again.</string>
+    <!-- FIX25 -->
+    <string name="guardian_lockout_started_error">5 wrong attempts. Try again after 30 seconds.</string>
+    <!-- FIX41 -->
+    <string name="guardian_lockout_countdown">Try again in %1$s s</string>
+    <!-- FIX25 -->
+    <string name="guardian_incorrect_pin_error">Incorrect PIN.</string>
+    <!-- FIX25 -->
+    <string name="guardian_unlocked_toast">Guardian session unlocked for 15 minutes.</string>
+    <!-- FIX25 -->
+    <string name="guardian_menu_unlocked_message">You can now edit app rules, routine, and permissions.</string>
+    <!-- FIX25 -->
+    <string name="guardian_menu_disabled_message">Guardian Control is off. Enable it to lock rules and permissions.</string>
+    <!-- FIX25 -->
+    <string name="guardian_btn_turn_off">Turn off Guardian Control</string>
+    <!-- FIX25 -->
+    <string name="guardian_btn_turn_on">Turn on Guardian Control</string>
+    <!-- FIX25 -->
+    <string name="guardian_locked_toast">Guardian session locked.</string>
+    <!-- FIX25 -->
+    <string name="guardian_disable_confirm_title">Turn off Guardian Control?</string>
+    <!-- FIX25 -->
+    <string name="guardian_disable_confirm_message">Anyone will be able to change app rules and routines without the PIN.</string>
+    <!-- FIX25 -->
+    <string name="btn_no">No</string>
+    <!-- FIX25 -->
+    <string name="guardian_btn_turn_off_confirm">Turn off</string>
+    <!-- FIX25 -->
+    <string name="guardian_disabled_toast">Guardian Control turned off.</string>
+    <!-- FIX25 -->
+    <string name="guardian_change_pin_message">Enter your new PIN twice.</string>
+    <!-- FIX25 -->
+    <string name="guardian_new_pin_hint">New 6–12 digit PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_updated_toast">Guardian PIN updated.</string>
+    <!-- FIX25 -->
+    <string name="guardian_session_expired_reenter">Session expired. Enter PIN again.</string>
+
+    <!-- FIX25 -->
+    <string name="gradient_preset_crimson_flame">Crimson Flame</string>
+    <!-- FIX25 -->
+    <string name="gradient_preset_ocean_pulse">Ocean Pulse</string>
+    <!-- FIX25 -->
+    <string name="gradient_preset_aurora_violet">Aurora Violet</string>
+    <!-- FIX25 -->
+    <string name="gradient_preset_emerald_mint">Emerald Mint</string>
+    <!-- FIX25 -->
+    <string name="gradient_preset_sunset_amber">Sunset Amber</string>
+    <!-- FIX25 -->
+    <string name="gradient_preset_midnight_ink">Midnight Ink</string>
+    <!-- FIX25 -->
+    <string name="color_picker_gradient_preview">Gradient Preview</string>
+    <!-- FIX25 -->
+    <string name="color_picker_tap_swatch_end">Tap a swatch for Color 2 (End):</string>
+    <!-- FIX25 -->
+    <string name="color_picker_tap_swatch_start">Tap a swatch for Color 1 (Start):</string>
+    <!-- FIX25 -->
+    <string name="color_picker_preset_colors">Preset colors:</string>
+    <!-- FIX25 -->
+    <string name="duration_hm_short">%1$sh %2$sm</string>
+    <!-- FIX25 -->
+    <string name="duration_h_short">%1$sh</string>
+    <!-- FIX25 -->
+    <string name="duration_m_short">%1$sm</string>
+    <!-- FIX25 -->
+    <string name="routine_daily_saved">Daily routine saved.</string>
+    <!-- FIX25 -->
+    <string name="routine_select_start_time">Select start time</string>
+    <!-- FIX25 -->
+    <string name="routine_select_end_time">Select end time</string>
+    <!-- FIX25 -->
+    <string name="routine_lockdown_started">Study lockdown started.</string>
+    <!-- FIX25 -->
+    <string name="sched_exam_mode_toggle_label">Exam Mode</string>
+    <!-- FIX25 -->
+    <string name="sched_exam_countdown_preview">Exam countdown: %1$sd %2$sh until %3$s</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_missing_fields">Enter title, start, and end dates.</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_end_before_start">End time must be after start time.</string>
+
+    <!-- FIX25 -->
+    <string name="btn_see_less">See less</string>
+    <!-- FIX25 -->
+    <string name="home_study_lockdown_active">Study lockdown active</string>
+    <!-- FIX25 -->
+    <string name="home_lockdown_off_status">Put the phone aside and focus on your studies.</string>
+    <!-- FIX25 -->
+    <string name="home_overlay_permission_active">Overlay permission: Active</string>
+    <!-- FIX25 -->
+    <string name="home_overlay_permission_off">Overlay permission: Off</string>
+    <!-- FIX25 -->
+    <string name="home_lockdown_running_timer">Lockdown running · %1$s</string>
+    <!-- FIX25 -->
+    <string name="home_no_lockdown_scheduled">No lockdown scheduled. Save a routine.</string>
+    <!-- FIX25 -->
+    <string name="label_today">Today</string>
+    <!-- FIX25 -->
+    <string name="label_tomorrow">Tomorrow</string>
+    <!-- FIX25 -->
+    <string name="home_wait_minutes">%1$s min later</string>
+    <!-- FIX25 -->
+    <string name="home_wait_hours">%1$s hr later</string>
+    <!-- FIX25 -->
+    <string name="home_wait_hours_minutes">%1$s hr %2$s min later</string>
+    <!-- FIX25 -->
+    <string name="home_next_lockdown_format">Next lockdown: %1$s at %2$s (%3$s)</string>
+    <!-- FIX25 -->
+    <string name="update_ready_install_title">Update ready - Install</string>
+    <!-- FIX25 -->
+    <string name="update_ready_install_message_version">The new Porte Bo! update (v%1$s) is downloaded and ready to install.</string>
+    <!-- FIX25 -->
+    <string name="update_ready_install_message">The new Porte Bo! update is downloaded and ready to install.</string>
+    <!-- FIX25 -->
+    <string name="btn_install">Install</string>
+    <!-- FIX25 -->
+    <string name="btn_dismiss">Dismiss</string>
+    <!-- FIX25 -->
+    <string name="badge_max_count">99+</string>
+    <!-- FIX25 -->
+    <string name="a11y_eye_comfort_on">Eye comfort on</string>
+    <!-- FIX25 -->
+    <string name="a11y_eye_comfort_off">Eye comfort off</string>
+    <!-- FIX25 -->
+    <string name="settings_warnings_saved">Warning messages saved.</string>
+    <!-- FIX25 -->
+    <string name="settings_dev_exited">Exited Developer Mode.</string>
+    <!-- FIX25 -->
+    <string name="update_checking">Checking for updates…</string>
+    <!-- FIX25 -->
+    <string name="update_already_latest">You already have the latest version.</string>
+    <!-- FIX25 -->
+    <string name="settings_version_format">Version %1$s</string>
+    <!-- FIX25 -->
+    <string name="perm_status_granted">Status: Granted</string>
+    <!-- FIX25 -->
+    <string name="perm_btn_manage">Manage</string>
+    <!-- FIX25 -->
+    <string name="restricted_settings_title">Allow Restricted Settings</string>
+    <!-- FIX25 -->
+    <string name="restricted_settings_message">On Android 13+, apps installed outside Google Play require enabling restricted settings before turning on Accessibility Service.\n\n1. Tap \"Open App Info\" below.\n2. Tap the ⋮ menu at top-right and choose \"Allow restricted settings\".\n3. Return and tap \"Open Accessibility Settings\" to enable Porte Bo!.</string>
+    <!-- FIX25 -->
+    <string name="restricted_settings_btn_app_info">1. Open App Info</string>
+    <!-- FIX25 -->
+    <string name="restricted_settings_btn_acc">2. Open Accessibility Settings</string>
+    <!-- FIX49 -->
+    <string name="acc_start_timeout_title">Protection didn\'t start</string>
+    <string name="acc_start_timeout_message">Protection didn\'t start. Turn PorteBo\'s Accessibility off and on once.</string>
+    <string name="acc_start_timeout_btn_settings">Open Accessibility Settings</string>
+    <!-- FIX25 -->
+    <string name="error_open_settings">Could not open settings.</string>
+    <!-- FIX25 -->
+    <string name="feedback_dialog_chooser_subtitle">Choose how you would like to send feedback to the developer.</string>
+    <!-- FIX25 -->
+    <string name="feedback_email_subject">Porte Bo! Feedback (v%1$s)</string>
+    <!-- FIX25 -->
+    <string name="feedback_send_email_chooser">Send email</string>
+    <!-- FIX25 -->
+    <string name="toast_value_copied">%1$s copied.</string>
+    <!-- FIX25 -->
+    <string name="settings_dev_taps_remaining">%1$s more taps to unlock Developer Tools.</string>
+    <!-- FIX25 -->
+    <string name="settings_dev_unlocked">Developer tools unlocked.</string>
+    <!-- FIX25 -->
+    <string name="update_current_version_format">Current version: %1$s</string>
+    <!-- FIX25 -->
+    <string name="update_release_notes_fallback">Improvements and fixes included in this update.</string>
+    <!-- FIX25 -->
+    <string name="update_downloading">Downloading…</string>
+    <!-- FIX25 -->
+    <string name="update_starting_download">Starting download…</string>
+    <!-- FIX25 -->
+    <string name="btn_try_again">Try again</string>
+
+    <!-- FIX25 -->
+    <string name="tier_count_all_format">All · %1$s</string>
+    <!-- FIX25 -->
+    <string name="tier_count_open_format">Open · %1$s</string>
+    <!-- FIX25 -->
+    <string name="tier_count_timer_format">Timer · %1$s</string>
+    <!-- FIX25 -->
+    <string name="tier_count_block_format">Block · %1$s</string>
+    <!-- FIX25 -->
+    <string name="notifications_empty">No notifications yet.</string>
+    <!-- FIX25 -->
+    <string name="notif_release_details_format">Running version: %1$s\nNew version: %2$s\nRelease notes: %3$s</string>
+    <!-- FIX25 -->
+    <string name="btn_update">Update</string>
+    <!-- FIX25 -->
+    <string name="notif_updated_badge">Updated ✓</string>
+
+    <!-- FIX25 -->
+    <string name="time_picker_clock">Clock</string>
+    <!-- FIX25 -->
+    <string name="a11y_switch_to_dark_theme">Switch to dark theme</string>
+    <!-- FIX25 -->
+    <string name="a11y_switch_to_light_theme">Switch to light theme</string>
+    <!-- FIX25 -->
+    <string name="update_progress_channel_name">App Updates</string>
+    <!-- FIX25 -->
+    <string name="update_progress_channel_desc">Shows update download and installation progress</string>
+    <!-- FIX25 -->
+    <string name="update_progress_notif_title">Porte Bo! Update</string>
+    <!-- FIX25 -->
+    <string name="update_install_ready_notif_title">Update ready to install</string>
+    <!-- FIX25 -->
+    <string name="update_install_ready_notif_body">Tap to open the installer</string>
+    <!-- FIX25 -->
+    <string name="update_failed_notif_title">Update Failed</string>
+    <!-- FIX25 -->
+    <string name="update_installing_notif_title">Installing Update</string>
+    <!-- FIX25 -->
+    <string name="update_installing_notif_body">Installer opened…</string>
+
+    <!-- FIX25 -->
+    <string name="mute_permission_required">Enable Notification Access for Porte Bo! to mute apps automatically.</string>
+    <!-- FIX25 -->
+    <string name="mute_app_muted_toast">Notifications muted for this app.</string>
+    <!-- FIX25 -->
+    <string name="mute_app_unmuted_toast">Notifications unmuted.</string>
+    <!-- FIX25 -->
+    <string name="guardian_only_edit_rules">Only a guardian can change app rules.</string>
+    <!-- FIX25 -->
+    <string name="app_role_system">System app · Always open</string>
+    <!-- FIX25 -->
+    <string name="app_role_study">Study-time app</string>
+
+    <!-- FIX25 -->
+    <string name="default_greylist_warning">Daily quota reached! Back to study.</string>
+    <!-- FIX25 -->
+    <string name="default_blacklist_warning">Blocked during study lockdown.</string>
+    <!-- FIX25 -->
+    <string name="default_doomscroll_question">Are you doomscrolling?</string>
+    <!-- FIX25 -->
+    <string name="date_unknown_time">Unknown time</string>
+    <!-- FIX25 -->
+    <string name="month_jan">Jan</string>
+    <!-- FIX25 -->
+    <string name="month_feb">Feb</string>
+    <!-- FIX25 -->
+    <string name="month_mar">Mar</string>
+    <!-- FIX25 -->
+    <string name="month_apr">Apr</string>
+    <!-- FIX25 -->
+    <string name="month_may">May</string>
+    <!-- FIX25 -->
+    <string name="month_jun">Jun</string>
+    <!-- FIX25 -->
+    <string name="month_jul">Jul</string>
+    <!-- FIX25 -->
+    <string name="month_aug">Aug</string>
+    <!-- FIX25 -->
+    <string name="month_sep">Sep</string>
+    <!-- FIX25 -->
+    <string name="month_oct">Oct</string>
+    <!-- FIX25 -->
+    <string name="month_nov">Nov</string>
+    <!-- FIX25 -->
+    <string name="month_dec">Dec</string>
+
+    <!-- FIX28 -->
+    <string name="toast_title_success">Done</string>
+    <!-- FIX28 -->
+    <string name="toast_title_error">Something went wrong</string>
+    <!-- FIX28 -->
+    <string name="toast_title_warning">Heads up</string>
+    <!-- FIX28 -->
+    <string name="toast_title_info">Note</string>
+    <!-- FIX28 -->
+    <string name="a11y_toast_dismiss">Dismiss</string>
+    <!-- FIX27 -->
+    <string name="debug_log_search_hint">Search logs…</string>
+    <!-- FIX27 -->
+    <string name="debug_log_btn_load_earlier">Load earlier (+%1$s)</string>
+    <!-- FIX27 -->
+    <string name="debug_log_empty_search">No matching log lines.</string>
+    <!-- FIX27 -->
+    <string name="debug_log_meta_size_exact">%1$s lines · %2$s</string>
+    <!-- FIX27 -->
+    <string name="debug_log_meta_size_partial">%1$s / %2$s lines · %3$s</string>
+    <!-- FIX27 -->
+    <string name="debug_log_meta_size_search_more">%1$s+ / %2$s lines · %3$s</string>
+    <!-- FIX27 -->
+    <string name="debug_log_size_bytes">%1$s B</string>
+    <!-- FIX27 -->
+    <string name="debug_log_size_kb">%1$s KB</string>
+    <!-- FIX27 -->
+    <string name="debug_log_size_mb">%1$s MB</string>
+    <!-- FIX27 -->
+    <string name="debug_log_btn_generate_100k">Generate 100k test lines</string>
+    <!-- FIX27 -->
+    <string name="debug_log_generating_100k">Generating 100k lines…</string>
+    <!-- FIX27 -->
+    <string name="debug_log_generated_100k">Generated 100,000 test log lines.</string>
+    <!-- FIX27 -->
+    <string name="debug_log_share_failed">Could not prepare log file to share.</string>
+
+    <!-- FIX29 -->
+    <string name="privacy_screen_title">Privacy Policy &amp; Terms</string>
+    <string name="privacy_settings_button">Privacy Policy &amp; Terms</string>
+    <string name="privacy_last_updated_label">Last updated: December 20, 2026</string>
+    <string name="privacy_version_label">Version %1$s</string>
+    <string name="privacy_contact_label">Contact: %1$s</string>
+    <string name="privacy_policy_heading">Privacy Policy</string>
+    <string name="privacy_policy_body">No accounts, ads, or analytics: Porte Bo! works on your device without user accounts, advertising SDKs, analytics, or Firebase/cloud databases.\n\nWhy Accessibility is used: Porte Bo! uses Android\'s Accessibility Service only to detect app switches by reading the package name from window-state and window-change events, with window content retrieval turned off. It never reads screen text, messages, passwords, or keystrokes. This runs solely on your device to enforce your app tiers, daily timers, check-ins, and lockdowns.\n\nPermissions and local storage: Display Over Other Apps draws block screens, check-ins, and the floating timer bubble. Notification Access reads only notification package names and keys to cancel notifications from apps you mute—never notification text or senders. Usage access (optional) is used only to read how long each app was in the foreground for the Home screen-time dashboard; it is shown only on this device, daily totals are stored in a private local file for up to 45 days, and it is never sent anywhere. You can revoke Usage access anytime in Android Settings. Installed app names and icons are read locally to build your app list. Boot, time-change, and exact-alarm permissions keep scheduled lockdowns, reminders, and daily update checks working. Your Guardian PIN is saved locally as a salted PBKDF2-HMAC-SHA1 hash (100,000 iterations), never in plain text. Settings, routines, timers, and local crash or rotating debug logs remain in private app storage with Android backup disabled. Logs leave your device only if you manually tap Share.\n\nUpdate checks and feedback: Update and release-note requests connect only to GitHub (github.com and api.github.com), which reveals your IP address and app version or client user-agent to GitHub and nothing else. Update installation hands the downloaded APK to Android\'s system installer. Feedback and release links open the external app you choose.\n\nDelete everything: Uninstall Porte Bo! (or clear app storage in Android Settings) to remove all saved settings, PIN hash, routines, daily usage data, and logs.</string>
+    <string name="privacy_terms_heading">Terms of Use</string>
+    <string name="privacy_terms_body">Parental and owner note: Porte Bo! is a personal focus and parental-control tool. The device owner, or a parent or guardian with proper authority, is responsible for setting up permissions, app rules, routines, and the Guardian PIN, and for lawful use of the device.\n\nNo warranty and lock limits: Porte Bo! is provided \"as is\" without warranty of any kind. Because it runs as a standard Android app without device-owner or root privileges, its lock can be bypassed by uninstalling the app, clearing app storage, revoking Accessibility, Overlay, or Usage access permissions, using Safe Mode, or changing Android settings.\n\nContact: %1$s (%2$s)</string>
+    <string name="privacy_btn_understand">I understand</string>
+    <string name="privacy_btn_close">Close</string>
+    <!-- FIX38 -->
+    <string name="privacy_scroll_hint">Scroll to the end to continue</string>
+
+    <!-- FIX30 -->
+    <string name="time_picker_preview_starts_at">Starts at %1$s</string>
+    <!-- FIX30 -->
+    <string name="time_picker_preview_ends_at">Ends at %1$s</string>
+    <!-- FIX30 -->
+    <string name="a11y_wheel_hour">Hour</string>
+    <!-- FIX30 -->
+    <string name="a11y_wheel_minute">Minute</string>
+    <!-- FIX30 -->
+    <string name="a11y_wheel_period">AM or PM</string>
+
+    <!-- FIX34b -->
+    <string name="a11y_more_info">More info</string>
+    <string name="info_tiers_title">App rules</string>
+    <string name="info_tiers_body">Whitelist stays open anytime. Greylist sets a daily limit; Blacklist blocks the app. Rules run only during an active lockdown.</string>
+    <string name="info_greylist_title">Greylist timers</string>
+    <string name="info_greylist_body">Counts daily limit and blocks the app when used up. The floating timer and Doomscroll check run only while open in lockdown.</string>
+    <string name="info_daily_routine_title">Daily routine</string>
+    <string name="info_daily_routine_body">Repeats daily between your start and end times. Deleting stops future repeats, without ending an active lockdown or Quick lockdown.</string>
+    <string name="info_quick_lock_title">Quick lockdown</string>
+    <string name="info_quick_lock_body">Starts a 1, 2, or 4-hour lockdown right away. Once started, it cannot be canceled or deleted until the timer ends.</string>
+    <string name="info_exam_routine_title">Scheduled Lockdown</string>
+    <string name="info_exam_routine_body">Runs across set start and end dates, with optional Exam Mode. Deleting removes the schedule without stopping an active lockdown.</string>
+    <string name="get_started_title">Get started</string>
+    <string name="get_started_progress">%1$s of %2$s</string>
+    <string name="get_started_all_set">You\'re all set</string>
+    <string name="get_started_open">Open</string>
+    <string name="get_started_dismiss_a11y">Dismiss getting started</string>
+    <string name="get_started_dismissed_toast">You can bring this back in Settings</string>
+    <string name="get_started_step_tiers">Organize your apps in App Tiers</string>
+    <string name="get_started_step_routine">Check your study routine</string>
+    <string name="get_started_step_guardian">Set a Guardian PIN (optional)</string>
+    <string name="info_guardian_title">Guardian PIN</string>
+    <string name="info_guardian_body">Locks App Tiers, Routines, and Settings with a PIN. Long-press the Porte Bo! logo in the top bar anytime to set up or unlock it.</string>
+    <string name="new_features_title">New in this version</string>
+    <string name="new_features_dismiss_a11y">Dismiss new features</string>
+    <string name="new_feat_eye_comfort_title">Eye Comfort</string>
+    <string name="new_feat_eye_comfort_desc">Softens screen colors for evening study in Settings</string>
+    <string name="new_feat_scheduled_lockdown_title">Scheduled lockdown</string>
+    <string name="new_feat_scheduled_lockdown_desc">Plan multi-day study schedules and Exam Mode</string>
+    <string name="new_feat_doomscroll_cooldown_title">Doomscroll cooldown</string>
+    <string name="new_feat_doomscroll_cooldown_desc">Greylist check-ins pause apps briefly after Yes</string>
+    <string name="new_feat_lockdown_warning_title">5-minute lockdown warning notification</string>
+    <string name="new_feat_lockdown_warning_desc">Notifies you 5 minutes before a routine begins</string>
+    <string name="new_feat_swipe_undo_title">Swipe to delete with Undo</string>
+    <string name="new_feat_swipe_undo_desc">Swipe any routine card to remove it, with Undo</string>
+    <string name="new_feat_privacy_terms_title">Privacy and Terms</string>
+    <string name="new_feat_privacy_terms_desc">See how Porte Bo! keeps all permissions offline</string>
+    <string name="settings_show_getting_started">Show getting started again</string>
+    <string name="settings_show_getting_started_toast">Getting started card will show on Home</string>
+    <string name="updated_notice_title">Updated to v%1$s</string>
+    <string name="updated_notice_see_whats_new">See what\'s new</string>
+    <string name="updated_notice_dismiss_a11y">Dismiss update notice</string>
+    <!-- FIX46 -->
+    <string name="usage_section_title">Screen time</string>
+    <string name="usage_period_24h">24 h</string>
+    <string name="usage_period_7d">7 days</string>
+    <string name="usage_period_30d">30 days</string>
+    <string name="usage_period_24h_label">Last 24 h</string>
+    <string name="usage_period_7d_label">Last 7 days</string>
+    <string name="usage_period_30d_label">Last 30 days</string>
+    <string name="usage_perm_title">See where your time goes</string>
+    <string name="usage_perm_body">Porte Bo! reads app usage on this phone only. Nothing ever leaves your device.</string>
+    <string name="usage_perm_btn">Allow usage access</string>
+    <string name="usage_empty">No usage recorded yet</string>
+    <string name="usage_data_since">Data since %1$s</string>
+    <string name="usage_others">Others</string>
+    <string name="usage_show_all">Show all</string>
+    <string name="usage_show_less">Show less</string>
+    <string name="usage_duration_hm">%1$s h %2$s m</string>
+    <string name="usage_duration_m">%1$s m</string>
+    <string name="usage_duration_lt1m">&lt; 1 m</string>
+    <!-- FIX46b Stage 2 -->
+    <string name="usage_accuracy_btn">Usage accuracy report</string>
+    <string name="usage_accuracy_title">Usage accuracy report</string>
+    <string name="usage_accuracy_loading">Building report…</string>
+    <string name="usage_accuracy_no_perm">Usage access is not granted. Enable it on Home first.</string>
+    <string name="usage_accuracy_share_subject">Porte Bo! Usage accuracy report</string>
+    <!-- FIX46d Stage 1 -->
+    <string name="usage_period_today">Today</string>
+    <string name="usage_period_today_label">Today</string>
+    <string name="usage_period_7d_cal_label">Today + 6 d</string>
+    <string name="usage_period_30d_cal_label">Today + 29 d</string>
+    <string name="usage_last_updated">Last updated %1$s</string>
+    <string name="info_usage_title">Screen time</string>
+    <string name="info_usage_body">Press and hold the ring for about 1.5 seconds to refresh usage data.\n\nChoose how periods are counted:</string>
+    <string name="usage_mode_calendar">From 12 am</string>
+    <string name="usage_mode_rolling">Last 24 hours</string>
+    <!-- FIX47 Stage 1 -->
+    <string name="tier_sort_more_desc">Sort options</string>
+    <string name="tier_sort_title">Sort by</string>
+    <string name="tier_sort_group_name">Name</string>
+    <string name="tier_sort_group_usage">Usage</string>
+    <string name="tier_sort_group_last_used">Last used</string>
+    <string name="tier_sort_group_size">Size</string>
+    <string name="tier_sort_name_asc">A to Z</string>
+    <string name="tier_sort_name_desc">Z to A</string>
+    <string name="tier_sort_usage_desc">Most used</string>
+    <string name="tier_sort_usage_asc">Least used</string>
+    <string name="tier_sort_last_used_desc">Most recent</string>
+    <string name="tier_sort_last_used_asc">Longest ago</string>
+    <string name="tier_sort_size_desc">Largest</string>
+    <string name="tier_sort_size_asc">Smallest</string>
+    <string name="tier_sort_needs_usage">Needs Usage access</string>
+    <string name="tier_sort_allow">Allow</string>
+    <string name="tier_meta_usage_30d">%1$s in 30 days</string>
+    <string name="tier_meta_usage_none">No usage in 30 days</string>
+    <string name="tier_meta_last_used_now">Last used just now</string>
+    <string name="tier_meta_last_used_min">Last used %1$s m ago</string>
+    <string name="tier_meta_last_used_hr">Last used %1$s h ago</string>
+    <string name="tier_meta_last_used_day">Last used %1$s day ago</string>
+    <string name="tier_meta_last_used_days">Last used %1$s days ago</string>
+    <string name="tier_meta_last_used_none">Not used recently</string>
+    <string name="tier_meta_size_approx">%1$s approx.</string>
+    <string name="tier_meta_size_unknown">Size unavailable</string>
+    <!-- FIX47 Stage 2 -->
+    <string name="app_cat_social">Social media</string>
+    <string name="app_cat_messaging">Messaging</string>
+    <string name="app_cat_video">Video &amp; streaming</string>
+    <string name="app_cat_games">Games</string>
+    <string name="app_cat_browser">Browser</string>
+    <string name="app_cat_ai">AI</string>
+    <string name="app_cat_audio">Music &amp; audio</string>
+    <string name="app_cat_shopping">Shopping</string>
+    <string name="app_cat_news">News</string>
+    <string name="app_cat_productivity">Productivity</string>
+    <string name="app_cat_education">Education</string>
+    <string name="app_cat_finance">Finance</string>
+    <string name="app_cat_maps">Maps &amp; travel</string>
+    <string name="app_cat_tools">Tools</string>
+    <string name="app_cat_system">System app</string>
+    <string name="app_cat_others">Others</string>
+    <string name="app_categories_report_btn">App categories report</string>
+    <string name="app_categories_report_title">App categories report</string>
+    <string name="app_categories_report_loading">Building report…</string>
+    <string name="app_categories_report_share_subject">PorteBo app categories report</string>
+    <string name="app_categories_report_share_failed">Could not create report file</string>
+    <string name="app_categories_report_no_share_app">No app found to share the report</string>
+    <string name="tier_save_changes_count">Save (%1$s)</string>
+    <string name="tier_saved_toast">Saved %1$s app changes</string>
+    <string name="tier_discard_changes">Discard changes</string>
+    <string name="tier_discard">Discard</string>
+    <string name="tier_unsaved_title">Unsaved changes</string>
+    <string name="tier_unsaved_message">Save or discard your pending app tier changes before leaving?</string>
+    <!-- Fix 47 stage 4b: Search clear button -->
+    <string name="app_tiers_search_clear">Clear search</string>
+    <!-- Fix 48: App Tiers command-palette search -->
+    <string name="tier_search_recent">Recent</string>
+    <string name="tier_search_categories">Categories</string>
+    <string name="tier_search_no_results">No matching apps</string>
+</resources>
