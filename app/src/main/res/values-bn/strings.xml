@@ -1,0 +1,851 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">পড়তে ব!</string>
+    <string name="app_sub_tag" translatable="false">Porte Bo!</string>
+    <string name="footer_instagram_handle" translatable="false">@pangash.sakib</string>
+
+    <string name="nav_home">হোম</string>
+    <string name="nav_app_tiers">App তালিকা</string>
+    <string name="nav_routine">রুটিন</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="notifications_title">Notification</string>
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_subtitle">App-এর Language, Theme, Permission আর Color কাস্টমাইজ করো</string>
+    <string name="settings_theme_desc">Light আর Dark মোড চেঞ্জ করো</string>
+    <string name="settings_language_desc">তোমার পছন্দের Language সিলেক্ট করো</string>
+
+    <string name="lockdown_active_banner">পড়ার Lockdown অন করো</string>
+    <string name="btn_edit_tiers">App-এর রুল বদলাও</string>
+    <string name="btn_see_more">আরও দেখো</string>
+    <string name="preview_stop_screen">Stop স্ক্রিন দেখো</string>
+    <string name="greylist_trackers_title">Greylist টাইমার</string>
+    <string name="greylist_trackers_desc">যে App খোলা, শুধু সেটার টাইমার চলবে। অন্য App-এর টাইমার থেমে থাকবে।</string>
+
+    <string name="no_cancel_rule_title">NO CANCEL রুল</string>
+    <string name="no_cancel_rule_desc">Lockdown একবার শুরু হলে টাইম শেষ না হওয়া পর্যন্ত Cancel করা যাবে না।</string>
+    <string name="daily_focus_title">ডেইলি Routine</string>
+    <string name="daily_focus_how_it_works">Start আর End টাইম সিলেক্ট করে Routine Save করো।</string>
+    <string name="btn_save_routine">Routine Save করো</string>
+    <string name="btn_1_hour">১ ঘণ্টা</string>
+    <string name="btn_2_hour">২ ঘণ্টা</string>
+    <string name="btn_4_hour">৪ ঘণ্টা</string>
+    <string name="quick_lockdown_title">কুইক Lockdown</string>
+    <string name="quick_lockdown_desc">পড়তে বসলে টাইম বেছে সাথে সাথে Lockdown অন করো।</string>
+    <string name="exam_routine_title">Scheduled Lockdown</string>
+    <string name="exam_routine_desc">নির্দিষ্ট Start ও End তারিখ-সময় সেট করো, অথবা Exam Mode অন করে কাউন্টডাউন দাও।</string>
+    <string name="btn_add_exam_date">Scheduled Lockdown যোগ করো</string>
+
+    <string name="stop_screen_title">থামো — এই App এখন বন্ধ</string>
+    <string name="stop_screen_box_title">Lockdown চলছে</string>
+    <string name="stop_screen_box_desc">Lockdown চলাকালীন এই App ব্যবহার করা যাবে না।</string>
+    <string name="stop_screen_btn_close">বন্ধ করো</string>
+    <string name="stop_screen_countdown">%1$s সেকেন্ডে বন্ধ হবে</string>
+
+    <string name="accessibility_desc">App বদলালে শনাক্ত করে Lockdown চালাতে Accessibility Service</string>
+    <string name="update_check_failed_rate_limit">আপডেট চেক করা যায়নি: GitHub এখন রিকোয়েস্ট সীমিত করেছে, পরে আবার চেষ্টা করো।</string>
+    <string name="update_check_failed_connection">আপডেট চেক করা যায়নি: GitHub-এ পৌঁছানো যায়নি, তোমার ইন্টারনেট কানেকশন চেক করো।</string>
+    <string name="update_download_in_progress">একটি Update ইতিমধ্যে ডাউনলোড হচ্ছে।</string>
+    <string name="btn_open_release_page">রিলিজ পেজ খুলুন</string>
+    <string name="error_no_browser_release_page">রিলিজ পেজ খোলার জন্য কোনো ব্রাউজার পাওয়া যায়নি।</string>
+    <string name="lockdown_reminder_channel_name">Lockdown রিমাইন্ডার</string>
+    <string name="lockdown_reminder_channel_desc">ডেইলি বা Scheduled Lockdown শুরু হওয়ার ৫ মিনিট আগে মনে করিয়ে দেয়</string>
+    <string name="lockdown_reminder_daily_title">ডেইলি Lockdown ৫ মিনিট পর শুরু হবে</string>
+    <string name="lockdown_reminder_scheduled_title">Scheduled Lockdown ৫ মিনিট পর শুরু হবে</string>
+    <string name="lockdown_reminder_body">খুলতে ট্যাপ করো</string>
+    <string name="routine_saved_starts_in">সেভ হয়েছে। %1$s পর শুরু হবে</string>
+    <string name="update_channel_name">আপডেট</string>
+    <string name="update_channel_desc">নতুন ভার্সন এলে বা আপডেট ইনস্টল হলে জানায়</string>
+    <string name="update_available_notif_title">নতুন ভার্সন %1$s পাওয়া গেছে</string>
+    <string name="update_available_notif_subtext">নতুন কী আছে তা Notification-এ দেখো</string>
+    <string name="update_available_notif_body">রিলিজ নোট দেখতে ও আপডেট করতে ট্যাপ করো</string>
+    <string name="update_installed_notif_title">v%1$s-এ আপডেট হয়েছে</string>
+    <string name="update_installed_notif_body">খুলতে ট্যাপ করো</string>
+    <string name="setup_reminder_channel_name">সেটআপ রিমাইন্ডার</string>
+    <string name="setup_reminder_channel_desc">Accessibility অনুমতি চালু না থাকলে একবার মনে করিয়ে দেয়</string>
+    <string name="setup_reminder_notif_title">Porte Bo! সেটআপ সম্পূর্ণ করো</string>
+    <string name="setup_reminder_notif_body">Lockdown ঠিকমতো কাজ করতে Accessibility Service চালু করো।</string>
+    <string name="time_period_am">AM</string>
+    <string name="time_period_pm">PM</string>
+    <string name="crash_last_section_title">সর্বশেষ ক্র্যাশ</string>
+    <string name="crash_log_empty">এখনো কোনো ক্র্যাশ রেকর্ড হয়নি।</string>
+    <string name="crash_btn_copy">কপি</string>
+    <string name="crash_btn_share">শেয়ার</string>
+    <string name="crash_btn_clear">মুছো</string>
+    <string name="crash_btn_simulate">ক্র্যাশ টেস্ট করো</string>
+    <string name="crash_simulate_dialog_title">ক্র্যাশ টেস্ট করবে?</string>
+    <string name="crash_simulate_dialog_message">এটি একটি টেস্ট RuntimeException ঘটাবে এবং অ্যাপ বন্ধ হয়ে যাবে, যাতে পুনরায় খুলে ক্র্যাশ লগার পরীক্ষা করতে পারো।</string>
+    <string name="crash_simulate_dialog_confirm">ক্র্যাশ ঘটাও</string>
+    <string name="crash_simulate_dialog_cancel">বাতিল</string>
+    <string name="crash_toast_copied">ক্র্যাশ রিপোর্ট কপি হয়েছে।</string>
+    <string name="crash_toast_cleared">ক্র্যাশ লগ মুছে ফেলা হয়েছে।</string>
+    <string name="crash_toast_no_share_app">শেয়ার করার জন্য কোনো অ্যাপ পাওয়া যায়নি।</string>
+    <string name="crash_share_chooser_title">ক্র্যাশ রিপোর্ট শেয়ার করো</string>
+    <string name="crash_share_subject">Porte Bo! ক্র্যাশ রিপোর্ট</string>
+    <string name="tiers_reminder_title">App তালিকা</string>
+    <string name="tiers_reminder_message">এখনো কোনো App সীমিত করা হয়নি। কোন App-গুলো সীমিত করবে তা বেছে নেবে?</string>
+    <string name="tiers_reminder_btn_choose">App বেছে নাও</string>
+    <string name="tiers_reminder_btn_later">পরে</string>
+    <string name="routine_deleted_snackbar">মুছে ফেলা হয়েছে</string>
+    <string name="routine_undo">ফিরিয়ে আনো</string>
+    <string name="debug_log_title">Debug লগ</string>
+    <string name="debug_log_verbose">বিস্তারিত (Verbose)</string>
+    <string name="debug_log_loading">লগ লোড হচ্ছে…</string>
+    <string name="debug_log_empty">এখনো কোনো Debug লগ নেই।</string>
+    <string name="debug_log_empty_filtered">কোনো মূল লগ নেই (%1$dটি লুকানো)।</string>
+    <string name="debug_log_meta_single">%1$s · %2$s</string>
+    <string name="debug_log_lines_count">%1$s লাইন</string>
+    <string name="debug_log_lines_filtered">%1$s / %2$s লাইন</string>
+    <string name="debug_log_btn_share">শেয়ার</string>
+    <string name="debug_log_btn_clear">মুছো</string>
+    <string name="debug_log_btn_close">বন্ধ</string>
+    <string name="debug_log_toast_cleared">লগ মুছে ফেলা হয়েছে।</string>
+    <string name="debug_log_toast_no_share_app">শেয়ার করার জন্য কোনো অ্যাপ পাওয়া যায়নি।</string>
+    <string name="debug_log_share_chooser_title">Debug লগ শেয়ার করো</string>
+    <string name="debug_log_share_subject">Porte Bo! Debug লগ</string>
+    <string name="setup_complete_title">সব সেটআপ সম্পন্ন!</string>
+    <string name="setup_complete_message">App Tiers-এ গিয়ে কোন App-গুলো সীমিত করবে তা বেছে নাও</string>
+    <string name="setup_complete_btn_open_tiers">App Tiers খোলো</string>
+    <string name="setup_complete_btn_later">পরে</string>
+    <string name="btn_copied">কপি হয়েছে</string>
+    <string name="btn_cleared">মুছে গেছে</string>
+    <string name="scheduled_lockdown_saved">Scheduled Lockdown সেভ হয়েছে।</string>
+    <string name="tiers_picker_done_snackbar">App তালিকা আপডেট হয়েছে।</string>
+    <string name="a11y_success_tick_done">%1$s, সম্পন্ন</string>
+
+    <!-- FIX25 -->
+    <string name="picker_title">অ্যাপ বেছে নাও (Greylist-এ যোগ)</string>
+    <!-- FIX25 -->
+    <string name="picker_search_hint">অ্যাপ খুঁজো…</string>
+    <!-- FIX25 -->
+    <string name="btn_done">হয়ে গেছে</string>
+    <!-- FIX25 -->
+    <string name="color_picker_title">App-এর Color বেছে নাও</string>
+    <!-- FIX25 -->
+    <string name="color_picker_subtitle">একটা Color অথবা Gradient সিলেক্ট করো</string>
+    <!-- FIX25 -->
+    <string name="color_picker_preview_label">Color প্রিভিউ</string>
+    <!-- FIX25 -->
+    <string name="color_picker_hex_placeholder">#E50914</string>
+    <!-- FIX25 -->
+    <string name="color_picker_tab_single">Single Color</string>
+    <!-- FIX25 -->
+    <string name="color_picker_tab_gradient">Gradient</string>
+    <!-- FIX25 -->
+    <string name="color_picker_build_gradient">নিজের Gradient বানাও</string>
+    <!-- FIX25 -->
+    <string name="color_picker_swap_gradient">⇄ বদলাও</string>
+    <!-- FIX25 -->
+    <string name="color_picker_stop_start">Color 1 (শুরু)</string>
+    <!-- FIX25 -->
+    <string name="color_picker_stop_end">Color 2 (শেষ)</string>
+    <!-- FIX25 -->
+    <string name="color_picker_dir_diagonal">↘ কোণাকুণি</string>
+    <!-- FIX25 -->
+    <string name="color_picker_dir_horizontal">→ পাশাপাশি</string>
+    <!-- FIX25 -->
+    <string name="color_picker_dir_vertical">↓ লম্বালম্বি</string>
+    <!-- FIX25 -->
+    <string name="color_picker_quick_presets">Preset কালার:</string>
+    <!-- FIX25 -->
+    <string name="color_picker_custom_mixer">নিজের মতো Color বানাও</string>
+    <!-- FIX25 -->
+    <string name="color_picker_hue">রঙ</string>
+    <!-- FIX25 -->
+    <string name="color_picker_sat">গাঢ়</string>
+    <!-- FIX25 -->
+    <string name="color_picker_bri">আলো</string>
+    <!-- FIX25 -->
+    <string name="btn_apply">Apply করো</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_subtitle">Start ও End তারিখ এবং সময় সেট করো।</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_title_hint">নাম দাও (যেমন: Deep Work বা Physics Exam)</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_starts">শুরু (Start Date &amp; Time)</string>
+    <!-- FIX25 -->
+    <string name="date_format_placeholder">YYYY-MM-DD</string>
+    <!-- FIX25 -->
+    <string name="time_hint_6pm">৬:০০ PM</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_ends">শেষ (End Date &amp; Time)</string>
+    <!-- FIX25 -->
+    <string name="time_hint_10pm">১০:০০ PM</string>
+    <!-- FIX25 -->
+    <string name="exam_mode_label">Exam Mode</string>
+    <!-- FIX25 -->
+    <string name="exam_mode_desc">End Date স্বয়ংক্রিয়ভাবে Exam কাউন্টডাউনে সেট হবে</string>
+    <!-- FIX25 -->
+    <string name="exam_preset_1d">১ দিন</string>
+    <!-- FIX25 -->
+    <string name="exam_preset_3d">৩ দিন</string>
+    <!-- FIX25 -->
+    <string name="exam_preset_7d">৭ দিন</string>
+    <!-- FIX25 -->
+    <string name="btn_save_scheduled_lockdown">Scheduled Lockdown Save করো</string>
+
+    <!-- FIX25 -->
+    <string name="feedback_dialog_subtitle">Developer-এর সাথে কীভাবে যোগাযোগ করতে চাও তা বেছে নাও।</string>
+    <!-- FIX25 -->
+    <string name="feedback_method_messenger">মেসেঞ্জার (Messenger)</string>
+    <!-- FIX25 -->
+    <string name="feedback_method_instagram">ইনস্টাগ্রাম (Instagram)</string>
+    <!-- FIX25 -->
+    <string name="feedback_method_email">ইমেইল (Email)</string>
+    <!-- FIX25 -->
+    <string name="guardian_change_pin">PIN বদলাও</string>
+    <!-- FIX25 -->
+    <string name="guardian_lock_now">এখনই লক করো</string>
+    <!-- FIX25 -->
+    <string name="quota_editor_hint">১ থেকে ১৮০ মিনিটের মধ্যে অ্যাপের কোটা ঠিক করো।</string>
+    <!-- FIX25 -->
+    <string name="quota_editor_daily_quota_hint">ডেইলি কোটা</string>
+
+    <!-- FIX25 -->
+    <string name="time_picker_title">সময় বেছে নাও</string>
+    <!-- FIX25 -->
+    <string name="time_picker_type">লিখো</string>
+    <!-- FIX25 -->
+    <string name="time_picker_minute_hint">MM</string>
+    <!-- FIX25 -->
+    <string name="btn_ok">ঠিক আছে</string>
+    <!-- FIX25 -->
+    <string name="update_dialog_title">নতুন Version পাওয়া গেছে</string>
+    <!-- FIX25 -->
+    <string name="update_version_placeholder">v1.8.0</string>
+    <!-- FIX25 -->
+    <string name="update_current_version_placeholder">বর্তমান ভার্সন: ১.৭.১</string>
+    <!-- FIX25 -->
+    <string name="update_release_notes_label">নতুন যা আছে</string>
+    <!-- FIX25 -->
+    <string name="update_btn_download_install">Download ও Install</string>
+    <!-- FIX25 -->
+    <string name="app_tiers_title">App-এর Rule ঠিক করো</string>
+    <!-- FIX25 -->
+    <string name="tier_filter_all">সব</string>
+    <!-- FIX25 -->
+    <string name="tier_filter_open">খোলা</string>
+    <!-- FIX25 -->
+    <string name="tier_filter_timer">Timer</string>
+    <!-- FIX25 -->
+    <string name="tier_filter_block">Block</string>
+    <!-- FIX25 -->
+    <string name="app_tiers_search_hint">App সার্চ করো</string>
+    <!-- FIX25 -->
+    <string name="app_tiers_add_app">App অ্যাড করো</string>
+
+    <!-- FIX25 -->
+    <string name="no_cancel_badge">NO CANCEL</string>
+    <!-- FIX25 -->
+    <string name="home_installed_apps">ফোনের সব App</string>
+    <!-- FIX25 -->
+    <string name="home_stop_screen_test_title">Block স্ক্রিন টেস্ট</string>
+    <!-- FIX25 -->
+    <string name="home_stop_screen_test_subtitle">App ব্লক স্ক্রিন কেমন দেখায় চেক করো</string>
+    <!-- FIX25 -->
+    <string name="settings_theme_title">থিম</string>
+    <!-- FIX25 -->
+    <string name="settings_eye_comfort_desc">Eye Comfort ফিল্টার</string>
+    <!-- FIX25 -->
+    <string name="settings_language_title">ভাষা</string>
+    <!-- FIX25 -->
+    <string name="lang_english">English</string>
+    <!-- FIX25 -->
+    <string name="lang_bangla">বাংলা</string>
+    <!-- FIX25 -->
+    <string name="settings_app_color_title">App-এর Color</string>
+    <!-- FIX25 -->
+    <string name="settings_app_color_desc">একটা Color অথবা Gradient বেছে নাও</string>
+    <!-- FIX25 -->
+    <string name="settings_permissions_title">Permission সেটিংস</string>
+    <!-- FIX25 -->
+    <string name="settings_locked_badge">Guardian লক</string>
+    <!-- FIX25 -->
+    <string name="settings_permissions_desc">App মনিটর, Block স্ক্রিন আর Notification মিউট করতে এই Permissionগুলো অন রাখো।</string>
+    <!-- FIX25 -->
+    <string name="perm_accessibility_service">Accessibility Service</string>
+    <!-- FIX25 -->
+    <string name="perm_status_off">অফ আছে (Not granted)</string>
+    <!-- FIX25 -->
+    <string name="perm_btn_allow">Allow করো</string>
+    <!-- FIX25 -->
+    <string name="perm_display_over_apps">অন্য App-এর ওপর দেখানো</string>
+    <!-- FIX25 -->
+    <string name="perm_mute_notifications">Notification মিউট</string>
+    <!-- FIX25 -->
+    <string name="settings_messages_title">সতর্কতা ও Block মেসেজ</string>
+    <!-- FIX25 -->
+    <string name="settings_messages_subtitle">টাইম শেষ, Block ও চেক-ইন মেসেজ ঠিক করো</string>
+    <!-- FIX25 -->
+    <string name="a11y_expand">খুলুন</string>
+    <!-- FIX25 -->
+    <string name="settings_time_up_message_label">টাইম শেষের মেসেজ</string>
+    <!-- FIX25 -->
+    <string name="settings_block_message_label">Block মেসেজ</string>
+    <!-- FIX25 -->
+    <string name="settings_checkin_prompt_label">চেক-ইন প্রশ্ন</string>
+    <!-- FIX25 -->
+    <string name="settings_checkin_prompt_hint">চেক-ইন প্রশ্ন (যেমন: তুমি কি অকারণে Scroll করছো?)</string>
+    <!-- FIX25 -->
+    <string name="settings_btn_save_messages">মেসেজ Save করো</string>
+    <!-- FIX25 -->
+    <string name="settings_dev_tools_title">Developer টুলস</string>
+    <!-- FIX25 -->
+    <string name="settings_dev_logout">Dev মোড Logout</string>
+    <!-- FIX25 -->
+    <string name="settings_about_title">Porte Bo! সম্পর্কে</string>
+    <!-- FIX25 -->
+    <string name="settings_about_subtitle">App-এর গাইড, Version আর Feedback</string>
+    <!-- FIX25 -->
+    <string name="settings_about_tagline">পড়তে ব! · পড়ায় মন দাও</string>
+    <!-- FIX25 -->
+    <string name="settings_version_placeholder">ভার্সন ১.৯.৪</string>
+    <!-- FIX25 -->
+    <string name="guide_whitelist_title">১. Whitelist · সবসময় খোলা</string>
+    <!-- FIX25 -->
+    <string name="guide_whitelist_desc">Calculator, PDF reader, Docs-এর মতো পড়ার App সবসময় খোলা থাকবে।</string>
+    <!-- FIX25 -->
+    <string name="guide_greylist_title">২. Greylist · ডেইলি Timer</string>
+    <!-- FIX25 -->
+    <string name="guide_greylist_desc">প্রতিটা App-এ আলাদা ডেইলি টাইম থাকবে। বের হলে Timer থেমে থাকবে।</string>
+    <!-- FIX25 -->
+    <string name="guide_blacklist_title">৩. Blacklist · Lockdown-এ Block</string>
+    <!-- FIX25 -->
+    <string name="guide_blacklist_desc">Lockdown চলাকালীন এই App ওপেন করলে Block স্ক্রিন দেখাবে।</string>
+    <!-- FIX25 -->
+    <string name="settings_btn_send_feedback">Feedback পাঠাও</string>
+    <!-- FIX25 -->
+    <string name="btn_collapse">বন্ধ করো</string>
+    <!-- FIX25 -->
+    <string name="settings_btn_check_updates">Update চেক করো</string>
+    <!-- FIX25 -->
+    <string name="settings_footer_created_with">"Created with ♥️ · "</string>
+    <!-- FIX25 -->
+    <string name="tier_protected_badge">লক হবে না</string>
+    <!-- FIX25 -->
+    <string name="tier_mute_label">মিউট</string>
+    <!-- FIX25 -->
+    <string name="tier_whitelist">Whitelist</string>
+    <!-- FIX25 -->
+    <string name="tier_greylist">Greylist</string>
+    <!-- FIX25 -->
+    <string name="tier_blacklist">Blacklist</string>
+    <!-- FIX25 -->
+    <string name="tier_daily_quota_label">ডেইলি টাইম:</string>
+    <!-- FIX25 -->
+    <string name="btn_open_app">খোলো</string>
+
+    <!-- FIX25 -->
+    <string name="bubble_default_app_name">App</string>
+    <!-- FIX25 -->
+    <string name="stop_screen_icon_desc">থামার আইকন</string>
+
+    <!-- FIX25 -->
+    <string name="tier_muted_label">মিউটেড</string>
+    <!-- FIX25 -->
+    <string name="tier_quota_minutes_format">%1$s মিনিট</string>
+    <!-- FIX25 -->
+    <string name="unit_min_short">মিনিট</string>
+    <!-- FIX25 -->
+    <string name="quota_editor_title">টাইমার কোটা</string>
+    <!-- FIX25 -->
+    <string name="btn_save">সেভ</string>
+    <!-- FIX25 -->
+    <string name="quota_editor_range_error">১–১৮০ মিনিটের মধ্যে দাও</string>
+
+    <!-- FIX25 -->
+    <string name="exam_countdown_format">কাউন্টডাউন: %1$s দিন %2$s ঘণ্টা বাকি</string>
+    <!-- FIX25 -->
+    <string name="exam_countdown_completed">সময় শেষ</string>
+
+    <!-- FIX25 -->
+    <string name="guardian_control_title">Guardian Control</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_setup_message">শিক্ষার্থীকে ফোন দেওয়ার আগে নিজে একটা PIN সেট করে নাও। PIN ভুলে গেলে অ্যাপের ডেটা ক্লিয়ার করলে সব সেটিংস মুছে যাবে।</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_digit_hint">৬–১২ ডিজিটের PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_reenter_hint">PIN আবার লিখো</string>
+    <!-- FIX25 -->
+    <string name="guardian_set_pin_title">Guardian PIN সেট করো</string>
+    <!-- FIX25 -->
+    <string name="guardian_btn_set_pin">সেট করো</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_invalid_error">৬–১২ ডিজিটের PIN দাও</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_mismatch_error">দুটো PIN মেলেনি</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_save_error">PIN সেভ হয়নি। আবার চেষ্টা করো।</string>
+    <!-- FIX25 -->
+    <string name="guardian_session_expired_retry">সেশন শেষ। আবার চেষ্টা করো।</string>
+    <!-- FIX25 -->
+    <string name="guardian_enabled_toast">Guardian Control চালু হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_label">Guardian PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_enter_pin_title">Guardian PIN দাও</string>
+    <!-- FIX25 -->
+    <string name="guardian_btn_unlock">খুলো</string>
+    <!-- FIX25 -->
+    <string name="guardian_lockout_wait_error">আর %1$s সেকেন্ড অপেক্ষা করো।</string>
+    <!-- FIX25 -->
+    <string name="guardian_lockout_started_error">৫ বার ভুল হয়েছে। ৩০ সেকেন্ড পরে আবার চেষ্টা করো।</string>
+    <!-- FIX41 -->
+    <string name="guardian_lockout_countdown">%1$s সেকেন্ড পরে আবার চেষ্টা করো</string>
+    <!-- FIX25 -->
+    <string name="guardian_incorrect_pin_error">PIN মেলেনি।</string>
+    <!-- FIX25 -->
+    <string name="guardian_unlocked_toast">Guardian session ১৫ মিনিটের জন্য খোলা হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="guardian_menu_unlocked_message">এখন তুমি অ্যাপের নিয়ম ও রুটিন পরিবর্তন করতে পারবে।</string>
+    <!-- FIX25 -->
+    <string name="guardian_menu_disabled_message">Guardian Control বন্ধ আছে। চালু করলে শিক্ষার্থী নিয়ম বদলাতে পারবে না।</string>
+    <!-- FIX25 -->
+    <string name="guardian_btn_turn_off">Guardian Control বন্ধ করো</string>
+    <!-- FIX25 -->
+    <string name="guardian_btn_turn_on">Guardian Control চালু করো</string>
+    <!-- FIX25 -->
+    <string name="guardian_locked_toast">Guardian session লক হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="guardian_disable_confirm_title">Guardian Control বন্ধ করবে?</string>
+    <!-- FIX25 -->
+    <string name="guardian_disable_confirm_message">বন্ধ করলে PIN ছাড়াই সব নিয়ম ও রুটিন বদলানো যাবে।</string>
+    <!-- FIX25 -->
+    <string name="btn_no">না</string>
+    <!-- FIX25 -->
+    <string name="guardian_btn_turn_off_confirm">বন্ধ করো</string>
+    <!-- FIX25 -->
+    <string name="guardian_disabled_toast">Guardian Control বন্ধ হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="guardian_change_pin_message">নতুন PIN দুবার লিখো।</string>
+    <!-- FIX25 -->
+    <string name="guardian_new_pin_hint">নতুন ৬–১২ ডিজিটের PIN</string>
+    <!-- FIX25 -->
+    <string name="guardian_pin_updated_toast">Guardian PIN বদলানো হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="guardian_session_expired_reenter">সেশন শেষ। আবার PIN দাও।</string>
+
+    <!-- FIX25 -->
+    <string name="gradient_preset_crimson_flame">ক্রিমসন ফ্লেম</string>
+    <!-- FIX25 -->
+    <string name="gradient_preset_ocean_pulse">ওশান পালস</string>
+    <!-- FIX25 -->
+    <string name="gradient_preset_aurora_violet">অরোরা ভায়োলেট</string>
+    <!-- FIX25 -->
+    <string name="gradient_preset_emerald_mint">এমেরাল্ড মিন্ট</string>
+    <!-- FIX25 -->
+    <string name="gradient_preset_sunset_amber">সানসেট অ্যাম্বার</string>
+    <!-- FIX25 -->
+    <string name="gradient_preset_midnight_ink">মিডনাইট ইঙ্ক</string>
+    <!-- FIX25 -->
+    <string name="color_picker_gradient_preview">Gradient প্রিভিউ</string>
+    <!-- FIX25 -->
+    <string name="color_picker_tap_swatch_end">Color 2-এর জন্য নিচ থেকে ট্যাপ করো:</string>
+    <!-- FIX25 -->
+    <string name="color_picker_tap_swatch_start">Color 1-এর জন্য নিচ থেকে ট্যাপ করো:</string>
+    <!-- FIX25 -->
+    <string name="color_picker_preset_colors">Preset কালার:</string>
+    <!-- FIX25 -->
+    <string name="duration_hm_short">%1$s ঘণ্টা %2$s মিনিট</string>
+    <!-- FIX25 -->
+    <string name="duration_h_short">%1$s ঘণ্টা</string>
+    <!-- FIX25 -->
+    <string name="duration_m_short">%1$s মিনিট</string>
+    <!-- FIX25 -->
+    <string name="routine_daily_saved">Routine Save হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="routine_select_start_time">Start টাইম সিলেক্ট করো</string>
+    <!-- FIX25 -->
+    <string name="routine_select_end_time">End টাইম সিলেক্ট করো</string>
+    <!-- FIX25 -->
+    <string name="routine_lockdown_started">Lockdown শুরু হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="sched_exam_mode_toggle_label">Exam Mode (কাউন্টডাউন অটো-ফিল)</string>
+    <!-- FIX25 -->
+    <string name="sched_exam_countdown_preview">Exam কাউন্টডাউন: %1$s দিন %2$s ঘণ্টা</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_missing_fields">নাম, Start এবং End তারিখ দাও।</string>
+    <!-- FIX25 -->
+    <string name="sched_lockdown_end_before_start">End সময় অবশ্যই Start সময়ের পরে হতে হবে।</string>
+
+    <!-- FIX25 -->
+    <string name="btn_see_less">কম দেখো</string>
+    <!-- FIX25 -->
+    <string name="home_study_lockdown_active">Lockdown অন আছে</string>
+    <!-- FIX25 -->
+    <string name="home_lockdown_off_status">Lockdown এখন বন্ধ। পড়তে বসলে অন করো।</string>
+    <!-- FIX25 -->
+    <string name="home_overlay_permission_active">Overlay পারমিশন: অন আছে</string>
+    <!-- FIX25 -->
+    <string name="home_overlay_permission_off">Overlay পারমিশন: অফ আছে</string>
+    <!-- FIX25 -->
+    <string name="home_lockdown_running_timer">Lockdown চলছে · বাকি %1$s</string>
+    <!-- FIX25 -->
+    <string name="home_no_lockdown_scheduled">কোনো Lockdown সেট করা নেই। Routine সেভ করো।</string>
+    <!-- FIX25 -->
+    <string name="label_today">আজ</string>
+    <!-- FIX25 -->
+    <string name="label_tomorrow">আগামীকাল</string>
+    <!-- FIX25 -->
+    <string name="home_wait_minutes">%1$s মিনিট পরে</string>
+    <!-- FIX25 -->
+    <string name="home_wait_hours">%1$s ঘণ্টা পরে</string>
+    <!-- FIX25 -->
+    <string name="home_wait_hours_minutes">%1$s ঘণ্টা %2$s মিনিট পরে</string>
+    <!-- FIX25 -->
+    <string name="home_next_lockdown_format">নেক্সট Lockdown: %1$s %2$s (%3$s)</string>
+    <!-- FIX25 -->
+    <string name="update_ready_install_title">Update প্রস্তুত - Install করো</string>
+    <!-- FIX25 -->
+    <string name="update_ready_install_message_version">নতুন Porte Bo! আপডেট (v%1$s) ডাউনলোড হয়েছে এবং ইনস্টল করার জন্য প্রস্তুত।</string>
+    <!-- FIX25 -->
+    <string name="update_ready_install_message">নতুন Porte Bo! আপডেট ডাউনলোড হয়েছে এবং ইনস্টল করার জন্য প্রস্তুত।</string>
+    <!-- FIX25 -->
+    <string name="btn_install">Install করো</string>
+    <!-- FIX25 -->
+    <string name="btn_dismiss">বাদ দাও</string>
+    <!-- FIX25 -->
+    <string name="badge_max_count">৯৯+</string>
+    <!-- FIX25 -->
+    <string name="a11y_eye_comfort_on">Eye Comfort অন আছে</string>
+    <!-- FIX25 -->
+    <string name="a11y_eye_comfort_off">Eye Comfort অফ আছে</string>
+    <!-- FIX25 -->
+    <string name="settings_warnings_saved">মেসেজ Save হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="settings_dev_exited">Dev মোড বন্ধ হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="update_checking">চেক হচ্ছে…</string>
+    <!-- FIX25 -->
+    <string name="update_already_latest">তুমি লেটেস্ট Version ব্যবহার করছো।</string>
+    <!-- FIX25 -->
+    <string name="settings_version_format">ভার্সন %1$s</string>
+    <!-- FIX25 -->
+    <string name="perm_status_granted">অন আছে (Granted)</string>
+    <!-- FIX25 -->
+    <string name="perm_btn_manage">সেটিংস</string>
+    <!-- FIX25 -->
+    <string name="restricted_settings_title">Restricted Settings চালু করো</string>
+    <!-- FIX25 -->
+    <string name="restricted_settings_message">Android 13 বা তার পরের ভার্সনে Play Store-এর বাইরে থেকে ইনস্টল করা App-এ Accessibility চালু করার আগে Restricted Settings অনুমতি দিতে হয়।\n\n১. নিচের \"App Info খোলো\" বাটনে ট্যাপ করো।\n২. উপরে ডান দিকের ⋮ মেনু থেকে \"Allow restricted settings\" সিলেক্ট করো।\n৩. ফিরে এসে \"Accessibility Settings খোলো\" থেকে Porte Bo! অন করো।</string>
+    <!-- FIX25 -->
+    <string name="restricted_settings_btn_app_info">১. App Info খোলো</string>
+    <!-- FIX25 -->
+    <string name="restricted_settings_btn_acc">২. Accessibility Settings খোলো</string>
+    <!-- FIX49 -->
+    <string name="acc_start_timeout_title">সুরক্ষা চালু হয়নি</string>
+    <string name="acc_start_timeout_message">সুরক্ষা চালু হয়নি। PorteBo-এর Accessibility একবার বন্ধ করে আবার চালু করো।</string>
+    <string name="acc_start_timeout_btn_settings">Accessibility Settings খোলো</string>
+    <!-- FIX25 -->
+    <string name="error_open_settings">সেটিংস খোলা যায়নি।</string>
+    <!-- FIX25 -->
+    <string name="feedback_dialog_chooser_subtitle">Developer-কে Feedback পাঠাতে একটি মাধ্যম বেছে নাও।</string>
+    <!-- FIX25 -->
+    <string name="feedback_email_subject">Porte Bo! Feedback (v%1$s)</string>
+    <!-- FIX25 -->
+    <string name="feedback_send_email_chooser">ইমেইল পাঠাও</string>
+    <!-- FIX25 -->
+    <string name="toast_value_copied">%1$s কপি হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="settings_dev_taps_remaining">Dev টুলস খুলতে আর %1$s বার ট্যাপ করো।</string>
+    <!-- FIX25 -->
+    <string name="settings_dev_unlocked">Developer টুলস চালু হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="update_current_version_format">বর্তমান ভার্সন: %1$s</string>
+    <!-- FIX25 -->
+    <string name="update_release_notes_fallback">এই আপডেটে নতুন উন্নতি যোগ করা হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="update_downloading">ডাউনলোড হচ্ছে…</string>
+    <!-- FIX25 -->
+    <string name="update_starting_download">ডাউনলোড শুরু হচ্ছে…</string>
+    <!-- FIX25 -->
+    <string name="btn_try_again">আবার চেষ্টা করো</string>
+
+    <!-- FIX25 -->
+    <string name="tier_count_all_format">সব · %1$s</string>
+    <!-- FIX25 -->
+    <string name="tier_count_open_format">খোলা · %1$s</string>
+    <!-- FIX25 -->
+    <string name="tier_count_timer_format">Timer · %1$s</string>
+    <!-- FIX25 -->
+    <string name="tier_count_block_format">Block · %1$s</string>
+    <!-- FIX25 -->
+    <string name="notifications_empty">এখন কোনো নোটিফিকেশন নেই।</string>
+    <!-- FIX25 -->
+    <string name="notif_release_details_format">বর্তমান Version: %1$s\nনতুন Version: %2$s\nনতুন কী কী আছে: %3$s</string>
+    <!-- FIX25 -->
+    <string name="btn_update">Update করো</string>
+    <!-- FIX25 -->
+    <string name="notif_updated_badge">আপডেট করা ✓</string>
+
+    <!-- FIX25 -->
+    <string name="time_picker_clock">ঘড়ি</string>
+    <!-- FIX25 -->
+    <string name="a11y_switch_to_dark_theme">ডার্ক থিমে যাও</string>
+    <!-- FIX25 -->
+    <string name="a11y_switch_to_light_theme">লাইট থিমে যাও</string>
+    <!-- FIX25 -->
+    <string name="update_progress_channel_name">App Update প্রোগ্রেস</string>
+    <!-- FIX25 -->
+    <string name="update_progress_channel_desc">App Update ডাউনলোড ও ইনস্টল প্রোগ্রেস দেখায়</string>
+    <!-- FIX25 -->
+    <string name="update_progress_notif_title">Porte Bo! আপডেট</string>
+    <!-- FIX25 -->
+    <string name="update_install_ready_notif_title">Update ইনস্টলের জন্য প্রস্তুত</string>
+    <!-- FIX25 -->
+    <string name="update_install_ready_notif_body">ইনস্টলার খুলতে এখানে ট্যাপ করো</string>
+    <!-- FIX25 -->
+    <string name="update_failed_notif_title">Update হয়নি</string>
+    <!-- FIX25 -->
+    <string name="update_installing_notif_title">Update ইনস্টল হচ্ছে</string>
+    <!-- FIX25 -->
+    <string name="update_installing_notif_body">Installer ওপেন হয়েছে…</string>
+
+    <!-- FIX25 -->
+    <string name="mute_permission_required">Notification মিউট করতে Porte Bo!-এর Notification Access অন করো।</string>
+    <!-- FIX25 -->
+    <string name="mute_app_muted_toast">এই App-এর Notification মিউট হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="mute_app_unmuted_toast">Notification আবার চালু হয়েছে।</string>
+    <!-- FIX25 -->
+    <string name="guardian_only_edit_rules">শুধু Guardian App-এর রুল বদলাতে পারবে।</string>
+    <!-- FIX25 -->
+    <string name="app_role_system">System অ্যাপ · সবসময় খোলা</string>
+    <!-- FIX25 -->
+    <string name="app_role_study">পড়ার সময়ের App</string>
+
+    <!-- FIX25 -->
+    <string name="default_greylist_warning">আজকের টাইম শেষ! এবার পড়তে বসো।</string>
+    <!-- FIX25 -->
+    <string name="default_blacklist_warning">Lockdown চলাকালীন এই App বন্ধ থাকবে।</string>
+    <!-- FIX25 -->
+    <string name="default_doomscroll_question">তুমি কি অকারণে Scroll করছো?</string>
+    <!-- FIX25 -->
+    <string name="date_unknown_time">সময় জানা যায়নি</string>
+    <!-- FIX25 -->
+    <string name="month_jan">জানুয়ারি</string>
+    <!-- FIX25 -->
+    <string name="month_feb">ফেব্রুয়ারি</string>
+    <!-- FIX25 -->
+    <string name="month_mar">মার্চ</string>
+    <!-- FIX25 -->
+    <string name="month_apr">এপ্রিল</string>
+    <!-- FIX25 -->
+    <string name="month_may">মে</string>
+    <!-- FIX25 -->
+    <string name="month_jun">জুন</string>
+    <!-- FIX25 -->
+    <string name="month_jul">জুলাই</string>
+    <!-- FIX25 -->
+    <string name="month_aug">আগস্ট</string>
+    <!-- FIX25 -->
+    <string name="month_sep">সেপ্টেম্বর</string>
+    <!-- FIX25 -->
+    <string name="month_oct">অক্টোবর</string>
+    <!-- FIX25 -->
+    <string name="month_nov">নভেম্বর</string>
+    <!-- FIX25 -->
+    <string name="month_dec">ডিসেম্বর</string>
+
+    <!-- FIX28 -->
+    <string name="toast_title_success">হয়েছে</string>
+    <!-- FIX28 -->
+    <string name="toast_title_error">কিছু একটা ভুল হয়েছে</string>
+    <!-- FIX28 -->
+    <string name="toast_title_warning">সতর্কতা</string>
+    <!-- FIX28 -->
+    <string name="toast_title_info">তথ্য</string>
+    <!-- FIX28 -->
+    <string name="a11y_toast_dismiss">বন্ধ করো</string>
+    <!-- FIX27 -->
+    <string name="debug_log_search_hint">লগ খুঁজো…</string>
+    <!-- FIX27 -->
+    <string name="debug_log_btn_load_earlier">আগেরগুলো লোড করো (+%1$s)</string>
+    <!-- FIX27 -->
+    <string name="debug_log_empty_search">মিলছে এমন কোনো লগ লাইন নেই।</string>
+    <!-- FIX27 -->
+    <string name="debug_log_meta_size_exact">%1$s লাইন · %2$s</string>
+    <!-- FIX27 -->
+    <string name="debug_log_meta_size_partial">%1$s / %2$s লাইন · %3$s</string>
+    <!-- FIX27 -->
+    <string name="debug_log_meta_size_search_more">%1$s+ / %2$s লাইন · %3$s</string>
+    <!-- FIX27 -->
+    <string name="debug_log_size_bytes">%1$s B</string>
+    <!-- FIX27 -->
+    <string name="debug_log_size_kb">%1$s KB</string>
+    <!-- FIX27 -->
+    <string name="debug_log_size_mb">%1$s MB</string>
+    <!-- FIX27 -->
+    <string name="debug_log_btn_generate_100k">১০০k টেস্ট লাইন তৈরি করো</string>
+    <!-- FIX27 -->
+    <string name="debug_log_generating_100k">১০০k লাইন তৈরি হচ্ছে…</string>
+    <!-- FIX27 -->
+    <string name="debug_log_generated_100k">১,০০,০০০টি টেস্ট লগ লাইন তৈরি হয়েছে।</string>
+    <!-- FIX27 -->
+    <string name="debug_log_share_failed">শেয়ার করার জন্য লগ ফাইল তৈরি করা যায়নি।</string>
+
+    <!-- FIX29 -->
+    <string name="privacy_screen_title">গোপনীয়তা নীতি ও শর্তাবলী</string>
+    <string name="privacy_settings_button">গোপনীয়তা নীতি ও শর্তাবলী</string>
+    <string name="privacy_last_updated_label">সর্বশেষ হালনাগাদ: ২০ ডিসেম্বর ২০২৬</string>
+    <string name="privacy_version_label">ভার্সন %1$s</string>
+    <string name="privacy_contact_label">যোগাযোগ: %1$s</string>
+    <string name="privacy_policy_heading">গোপনীয়তা নীতি</string>
+    <string name="privacy_policy_body">কোনো অ্যাকাউন্ট, বিজ্ঞাপন বা অ্যানালিটিক্স নেই: Porte Bo! আপনার ফোনেই কাজ করে—এতে কোনো অ্যাকাউন্ট, বিজ্ঞাপন SDK, অ্যানালিটিক্স বা Firebase/ক্লাউড সার্ভার নেই।\n\nAccessibility কেন ব্যবহার করা হয়: অ্যাপ পরিবর্তনের সময় শুধু সক্রিয় উইন্ডোর প্যাকেজ নাম বুঝতে (window-state ও window-change ইভেন্ট, যেখানে window content পড়া বন্ধ রাখা হয়েছে) Porte Bo! Android-এর Accessibility Service ব্যবহার করে। এটি স্ক্রিনের লেখা, মেসেজ, পাসওয়ার্ড বা কীস্ট্রোক পড়ে না। শুধু আপনার সেট করা অ্যাপ সীমা, টাইমার, চেক-ইন ও লকডাউন চালাতেই এটি ব্যবহৃত হয়।\n\nঅনুমতি ও লোকাল স্টোরেজ: Display Over Other Apps অনুমতি ব্লক স্ক্রিন, চেক-ইন ও ভাসমান টাইমার দেখায়। Notification Access শুধু আপনার মিউট করা অ্যাপের নোটিফিকেশন সরাতে প্যাকেজ নাম ও কী পড়ে—নোটিফিকেশনের লেখা বা প্রেরকের তথ্য নয়। Usage access (ঐচ্ছিক) শুধু Home স্ক্রিন-টাইম ড্যাশবোর্ডের জন্য প্রতিটি অ্যাপ কতক্ষণ ফোরগ্রাউন্ডে ছিল তা পড়তে ব্যবহৃত হয়; এটি কেবল এই ডিভাইসেই দেখানো হয়, দৈনিক মোট সময় একটি প্রাইভেট লোকাল ফাইলে সর্বোচ্চ ৪৫ দিন সংরক্ষিত থাকে, এবং কখনোই কোথাও পাঠানো হয় না। আপনি যেকোনো সময় Android Settings থেকে এই অনুমতি বন্ধ করতে পারেন। অ্যাপ তালিকা দেখাতে ফোনে ইনস্টল থাকা অ্যাপের নাম ও আইকন লোকালি পড়া হয়। Boot, সময় পরিবর্তন ও Exact Alarm অনুমতি রুটিন, রিমাইন্ডার ও সক্রিয় লকডাউন চালু রাখে। আপনার Guardian PIN সল্টসহ PBKDF2-HMAC-SHA1 হ্যাশ (১,০০,০০০ ইটারেশন) হিসেবে লোকালি সংরক্ষিত থাকে—সাধারণ টেক্সট হিসেবে নয়। সেটিংস, রুটিন, টাইমার ও ক্র্যাশ বা ঘূর্ণায়মান ডিবাগ লগ কেবল অ্যাপের নিজস্ব স্টোরেজে থাকে (Android ব্যাকআপ বন্ধ)। আপনি নিজে Share বাটনে ট্যাপ না করলে কোনো লগ ডিভাইসের বাইরে যায় না।\n\nআপডেট চেক ও ফিডব্যাক: আপডেট ও রিলিজ-নোট চেক করতে অ্যাপটি শুধু GitHub-এ (github.com ও api.github.com) অনুরোধ পাঠায়, যেখানে শুধু আপনার IP ঠিকানা ও অ্যাপ ভার্সন বা ইউজার-এজেন্ট GitHub জানতে পারে, আর কিছুই নয়। ডাউনলোড করা APK ইনস্টলের জন্য Android-এর সিস্টেম ইনস্টলার ব্যবহৃত হয়। Feedback ও রিলিজ লিংক আপনার বেছে নেওয়া অ্যাপে খোলে।\n\nসবকিছু মুছে ফেলা: Porte Bo! আনইনস্টল করলে (অথবা Android Settings থেকে অ্যাপ স্টোরেজ ক্লিয়ার করলে) সব সেটিংস, পিন হ্যাশ, রুটিন, দৈনিক ব্যবহারের তথ্য ও লগ সম্পূর্ণ মুছে যায়।</string>
+    <string name="privacy_terms_heading">ব্যবহারের শর্তাবলী</string>
+    <string name="privacy_terms_body">অভিভাবক ও মালিকের দায়িত্ব: Porte Bo! একটি পড়াশোনায় মনোযোগ ও অভিভাবকীয় নিয়ন্ত্রণের সহায়ক টুল। অনুমতি, অ্যাপ নিয়ম, রুটিন ও Guardian PIN সেট করা এবং ডিভাইসের বৈধ ও সঠিক ব্যবহারের দায়িত্ব ডিভাইসের মালিক বা অনুমোদিত অভিভাবকের।\n\nওয়ারেন্টি নেই ও লকের সীমাবদ্ধতা: Porte Bo! কোনো ধরনের ওয়ারেন্টি ছাড়াই \"যেমন আছে তেমন\" অবস্থায় দেওয়া হয়েছে। এটি কোনো ডিভাইস-ওনার বা রুট-স্তরের অ্যাপ নয়; তাই অ্যাপ আনইনস্টল করে, অ্যাপ স্টোরেজ ক্লিয়ার করে, Accessibility, Overlay বা Usage access অনুমতি বন্ধ করে, Safe Mode ব্যবহার করে বা Android সেটিংস বদলে এই লক এড়িয়ে যাওয়া সম্ভব।\n\nযোগাযোগ: %1$s (%2$s)</string>
+    <string name="privacy_btn_understand">আমি বুঝেছি</string>
+    <string name="privacy_btn_close">বন্ধ করো</string>
+    <!-- FIX38 -->
+    <string name="privacy_scroll_hint">চালিয়ে যেতে শেষ পর্যন্ত স্ক্রল করো</string>
+
+    <!-- FIX30 -->
+    <string name="time_picker_preview_starts_at">শুরু হবে %1$s</string>
+    <!-- FIX30 -->
+    <string name="time_picker_preview_ends_at">শেষ হবে %1$s</string>
+    <!-- FIX30 -->
+    <string name="a11y_wheel_hour">ঘণ্টা</string>
+    <!-- FIX30 -->
+    <string name="a11y_wheel_minute">মিনিট</string>
+    <!-- FIX30 -->
+    <string name="a11y_wheel_period">AM বা PM</string>
+
+    <!-- FIX34b -->
+    <string name="a11y_more_info">আরও তথ্য</string>
+    <string name="info_tiers_title">App-এর নিয়ম</string>
+    <string name="info_tiers_body">Whitelist সবসময় খোলা থাকে। Greylist-এ দৈনিক সীমা থাকে; Blacklist অ্যাপ বন্ধ রাখে। নিয়মগুলো শুধু Lockdown চলাকালীন কাজ করে।</string>
+    <string name="info_greylist_title">Greylist টাইমার</string>
+    <string name="info_greylist_body">দৈনিক সময় সীমা গুনে রাখে ও শেষ হলে অ্যাপ ব্লক করে। শুধু Lockdown-এ অ্যাপটি খোলা থাকলে ভাসমান টাইমার ও Doomscroll চেক চলে।</string>
+    <string name="info_daily_routine_title">ডেইলি Routine</string>
+    <string name="info_daily_routine_body">প্রতিদিন দেওয়া শুরু ও শেষের সময়ের মধ্যে চলে। ডিলিট করলে পরের দিনের রুটিন থামে, কিন্তু চালু লক স্ক্রিন বা কুইক Lockdown থামে না।</string>
+    <string name="info_quick_lock_title">কুইক Lockdown</string>
+    <string name="info_quick_lock_body">১, ২ বা ৪ ঘণ্টার Lockdown সাথে সাথে শুরু করে। একবার শুরু হলে সময় শেষ না হওয়া পর্যন্ত বাতিল বা ডিলিট করা যায় না।</string>
+    <string name="info_exam_routine_title">Scheduled Lockdown</string>
+    <string name="info_exam_routine_body">নির্দিষ্ট তারিখ ও সময়ে চলে, চাইলে Exam Mode-ও নেওয়া যায়। ডিলিট করলে শিডিউল মুছে যায়, তবে চালু থাকা লক স্ক্রিন থামে না।</string>
+    <string name="get_started_title">শুরু করো</string>
+    <string name="get_started_progress">%2$sটির মধ্যে %1$sটি</string>
+    <string name="get_started_all_set">সবকিছু তৈরি</string>
+    <string name="get_started_open">খোলো</string>
+    <string name="get_started_dismiss_a11y">শুরু করার কার্ড বন্ধ করো</string>
+    <string name="get_started_dismissed_toast">Settings থেকে এটি আবার ফিরিয়ে আনতে পারবে</string>
+    <string name="get_started_step_tiers">App তালিকা থেকে অ্যাপ সাজাও</string>
+    <string name="get_started_step_routine">তোমার পড়ার রুটিন ঠিক করো</string>
+    <string name="get_started_step_guardian">Guardian PIN সেট করো (ঐচ্ছিক)</string>
+    <string name="info_guardian_title">Guardian PIN</string>
+    <string name="info_guardian_body">একটি PIN দিয়ে App তালিকা, রুটিন ও Settings লক করে রাখে। সেট বা আনলক করতে যেকোনো সময় ওপরের Porte Bo! লোগোতে লং-প্রেস করো।</string>
+    <string name="new_features_title">এই ভার্সনে নতুন</string>
+    <string name="new_features_dismiss_a11y">নতুন ফিচার কার্ড বন্ধ করো</string>
+    <string name="new_feat_eye_comfort_title">Eye Comfort</string>
+    <string name="new_feat_eye_comfort_desc">রাতের পড়াশোনার জন্য Settings-এ চোখের আরামদায়ক রং</string>
+    <string name="new_feat_scheduled_lockdown_title">Scheduled lockdown</string>
+    <string name="new_feat_scheduled_lockdown_desc">একাধিক দিনের রুটিন ও Exam Mode সেট করো</string>
+    <string name="new_feat_doomscroll_cooldown_title">Doomscroll cooldown</string>
+    <string name="new_feat_doomscroll_cooldown_desc">Greylist চেক-ইনে Yes দিলে অ্যাপ কিছুক্ষণ বিরতি নেয়</string>
+    <string name="new_feat_lockdown_warning_title">৫-মিনিট আগে Lockdown নোটিফিকেশন</string>
+    <string name="new_feat_lockdown_warning_desc">রুটিন শুরুর ৫ মিনিট আগে জানিয়ে দেয়</string>
+    <string name="new_feat_swipe_undo_title">Swipe করে ডিলিট ও Undo</string>
+    <string name="new_feat_swipe_undo_desc">রুটিন কার্ড স্লাইড করে মুছে ফেলো ও Undo করো</string>
+    <string name="new_feat_privacy_terms_title">Privacy ও Terms</string>
+    <string name="new_feat_privacy_terms_desc">Porte Bo! অফলাইনে অনুমতি কীভাবে ব্যবহার করে দেখো</string>
+    <string name="settings_show_getting_started">আবার শুরু করার কার্ড দেখাও</string>
+    <string name="settings_show_getting_started_toast">Home-এ শুরু করার কার্ড আবার দেখাবে</string>
+    <string name="updated_notice_title">v%1$s-এ আপডেট হয়েছে</string>
+    <string name="updated_notice_see_whats_new">নতুন কী আছে দেখো</string>
+    <string name="updated_notice_dismiss_a11y">আপডেট বার্তা বন্ধ করো</string>
+    <!-- FIX46 -->
+    <string name="usage_section_title">স্ক্রিন টাইম</string>
+    <string name="usage_period_24h">২৪ ঘ</string>
+    <string name="usage_period_7d">৭ দিন</string>
+    <string name="usage_period_30d">৩০ দিন</string>
+    <string name="usage_period_24h_label">শেষ ২৪ ঘণ্টা</string>
+    <string name="usage_period_7d_label">শেষ ৭ দিন</string>
+    <string name="usage_period_30d_label">শেষ ৩০ দিন</string>
+    <string name="usage_perm_title">তোমার সময় কোথায় যাচ্ছে দেখো</string>
+    <string name="usage_perm_body">Porte Bo! শুধু এই ফোনেই অ্যাপ ব্যবহারের হিসাব পড়ে। কোনো তথ্য বাইরে পাঠানো হয় না।</string>
+    <string name="usage_perm_btn">ব্যবহারের অনুমতি দাও</string>
+    <string name="usage_empty">এখনো কোনো ব্যবহারের তথ্য নেই</string>
+    <string name="usage_data_since">%1$s থেকে তথ্য</string>
+    <string name="usage_others">অন্যান্য</string>
+    <string name="usage_show_all">সব দেখো</string>
+    <string name="usage_show_less">কম দেখাও</string>
+    <string name="usage_duration_hm">%1$s ঘণ্টা %2$s মি</string>
+    <string name="usage_duration_m">%1$s মি</string>
+    <string name="usage_duration_lt1m">&lt; ১ মি</string>
+    <!-- FIX46b Stage 2 -->
+    <string name="usage_accuracy_btn">Usage accuracy report</string>
+    <string name="usage_accuracy_title">Usage accuracy report</string>
+    <string name="usage_accuracy_loading">রিপোর্ট তৈরি হচ্ছে…</string>
+    <string name="usage_accuracy_no_perm">Usage access অনুমতি দেওয়া হয়নি। আগে Home থেকে চালু করো।</string>
+    <string name="usage_accuracy_share_subject">Porte Bo! Usage accuracy report</string>
+    <!-- FIX46d Stage 1 -->
+    <string name="usage_period_today">আজ</string>
+    <string name="usage_period_today_label">আজ</string>
+    <string name="usage_period_7d_cal_label">আজ + ৬ দিন</string>
+    <string name="usage_period_30d_cal_label">আজ + ২৯ দিন</string>
+    <string name="usage_last_updated">সর্বশেষ আপডেট %1$s</string>
+    <string name="info_usage_title">স্ক্রিন টাইম</string>
+    <string name="info_usage_body">তথ্য রিফ্রেশ করতে রিংটি প্রায় ১.৫ সেকেন্ড চেপে ধরো।\n\nসময় কীভাবে গোনা হবে বেছে নাও:</string>
+    <string name="usage_mode_calendar">রাত ১২টা থেকে</string>
+    <string name="usage_mode_rolling">শেষ ২৪ ঘণ্টা</string>
+    <!-- FIX47 Stage 1 -->
+    <string name="tier_sort_more_desc">সাজানোর অপশন</string>
+    <string name="tier_sort_title">সাজাও</string>
+    <string name="tier_sort_group_name">নাম</string>
+    <string name="tier_sort_group_usage">ব্যবহার</string>
+    <string name="tier_sort_group_last_used">শেষ ব্যবহার</string>
+    <string name="tier_sort_group_size">আকার</string>
+    <string name="tier_sort_name_asc">A থেকে Z</string>
+    <string name="tier_sort_name_desc">Z থেকে A</string>
+    <string name="tier_sort_usage_desc">বেশি ব্যবহৃত</string>
+    <string name="tier_sort_usage_asc">কম ব্যবহৃত</string>
+    <string name="tier_sort_last_used_desc">সম্প্রতি ব্যবহৃত</string>
+    <string name="tier_sort_last_used_asc">অনেক আগে</string>
+    <string name="tier_sort_size_desc">সবচেয়ে বড়</string>
+    <string name="tier_sort_size_asc">সবচেয়ে ছোট</string>
+    <string name="tier_sort_needs_usage">Usage access দরকার</string>
+    <string name="tier_sort_allow">অনুমতি</string>
+    <string name="tier_meta_usage_30d">৩০ দিনে %1$s</string>
+    <string name="tier_meta_usage_none">৩০ দিনে কোনো ব্যবহার নেই</string>
+    <string name="tier_meta_last_used_now">এইমাত্র ব্যবহৃত</string>
+    <string name="tier_meta_last_used_min">%1$s মি আগে ব্যবহৃত</string>
+    <string name="tier_meta_last_used_hr">%1$s ঘণ্টা আগে ব্যবহৃত</string>
+    <string name="tier_meta_last_used_day">%1$s দিন আগে ব্যবহৃত</string>
+    <string name="tier_meta_last_used_days">%1$s দিন আগে ব্যবহৃত</string>
+    <string name="tier_meta_last_used_none">সম্প্রতি ব্যবহৃত হয়নি</string>
+    <string name="tier_meta_size_approx">প্রায় %1$s</string>
+    <string name="tier_meta_size_unknown">আকার পাওয়া যায়নি</string>
+    <!-- FIX47 Stage 2 -->
+    <string name="app_cat_social">সোশ্যাল মিডিয়া</string>
+    <string name="app_cat_messaging">মেসেজিং</string>
+    <string name="app_cat_video">ভিডিও ও স্ট্রিমিং</string>
+    <string name="app_cat_games">গেমস</string>
+    <string name="app_cat_browser">ব্রাউজার</string>
+    <string name="app_cat_ai">AI</string>
+    <string name="app_cat_audio">গান ও অডিও</string>
+    <string name="app_cat_shopping">শপিং</string>
+    <string name="app_cat_news">সংবাদ</string>
+    <string name="app_cat_productivity">প্রোডাক্টিভিটি</string>
+    <string name="app_cat_education">শিক্ষা</string>
+    <string name="app_cat_finance">ফাইন্যান্স</string>
+    <string name="app_cat_maps">ম্যাপস ও ভ্রমণ</string>
+    <string name="app_cat_tools">টুলস</string>
+    <string name="app_cat_system">সিস্টেম অ্যাপ</string>
+    <string name="app_cat_others">অন্যান্য</string>
+    <string name="app_categories_report_btn">অ্যাপ ক্যাটাগরি রিপোর্ট</string>
+    <string name="app_categories_report_title">অ্যাপ ক্যাটাগরি রিপোর্ট</string>
+    <string name="app_categories_report_loading">রিপোর্ট তৈরি হচ্ছে…</string>
+    <string name="app_categories_report_share_subject">PorteBo অ্যাপ ক্যাটাগরি রিপোর্ট</string>
+    <string name="app_categories_report_share_failed">রিপোর্ট ফাইল তৈরি করা যায়নি</string>
+    <string name="app_categories_report_no_share_app">রিপোর্ট শেয়ার করার অ্যাপ পাওয়া যায়নি</string>
+    <string name="tier_save_changes_count">সেভ (%1$s)</string>
+    <string name="tier_saved_toast">%1$sটি অ্যাপের পরিবর্তন সেভ হয়েছে</string>
+    <string name="tier_discard_changes">পরিবর্তন বাদ দিন</string>
+    <string name="tier_discard">বাদ দিন</string>
+    <string name="tier_unsaved_title">অসংরক্ষিত পরিবর্তন</string>
+    <string name="tier_unsaved_message">বের হওয়ার আগে অ্যাপ টিয়ারের অসংরক্ষিত পরিবর্তন সেভ করবেন নাকি বাদ দেবেন?</string>
+    <!-- Fix 47 stage 4b: Search clear button -->
+    <string name="app_tiers_search_clear">সার্চ মুছো</string>
+    <!-- Fix 48: App Tiers command-palette search -->
+    <string name="tier_search_recent">সাম্প্রতিক</string>
+    <string name="tier_search_categories">ক্যাটাগরি</string>
+    <string name="tier_search_no_results">কোনো অ্যাপ পাওয়া যায়নি</string>
+</resources>
